@@ -1,5 +1,5 @@
 {
- "version": "2026-12-16c",
+ "version": "2026-12-16d",
  "trainer": "https://claude.ai/artifact/KWS6v27hUxBeH7HjJiYQpi",
  "words": [
   {
@@ -2013,6 +2013,138 @@
     "She said she was fed up of the morning hold-ups."
    ],
    "tip": "is → was; і пам'ятай: fed up with."
+  },
+  {
+   "t": "Плутані фрази",
+   "ua": "Вони живуть на околиці міста.",
+   "ok": "They live on the outskirts of the city.",
+   "no": [
+    "They live on outskirts of the city.",
+    "They live at the outskirt of the city.",
+    "They live on the suburb of the city."
+   ],
+   "tip": "Околиця — on the outskirts (завжди множина й «the»). Передмістя — in the suburbs."
+  },
+  {
+   "t": "Плутані фрази",
+   "ua": "Діти грали у футбол на вулиці.",
+   "ok": "The children were playing football in the street.",
+   "no": [
+    "The children were playing football at the street.",
+    "The children were playing football in street.",
+    "The children were playing football on street."
+   ],
+   "tip": "BrE: in the street; AmE: on the street. Артикль «the» обов'язковий."
+  },
+  {
+   "t": "Плутані фрази",
+   "ua": "На початку фільму є дивна сцена.",
+   "ok": "At the beginning of the film, there is a strange scene.",
+   "no": [
+    "On the beginning of the film, there is a strange scene.",
+    "At beginning of the film, there is a strange scene.",
+    "At the begin of the film, there is a strange scene."
+   ],
+   "tip": "Початок чогось конкретного — at the beginning of… Просто «спочатку» — in the beginning."
+  },
+  {
+   "t": "Плутані фрази",
+   "ua": "Я передзвоню тобі трохи згодом.",
+   "ok": "I'll call you back in a while.",
+   "no": [
+    "I'll call you back for a while.",
+    "I'll call you back during a while.",
+    "I'll call you back in while."
+   ],
+   "tip": "in a while — через деякий час; for a while — протягом деякого часу."
+  },
+  {
+   "t": "Плутані фрази",
+   "ua": "Вона лежить у лікарні вже тиждень.",
+   "ok": "She has been in hospital for a week.",
+   "no": [
+    "She is in hospital since a week.",
+    "She has been at hospital for a week.",
+    "She has been in hospital during a week."
+   ],
+   "tip": "Як пацієнт — in hospital (BrE). Перебувати в будівлі — at the hospital. Тривалість — for."
+  },
+  {
+   "t": "Плутані фрази",
+   "ua": "Зачекай мене на розі.",
+   "ok": "Wait for me at the corner.",
+   "no": [
+    "Wait for me in the corner.",
+    "Wait me at the corner.",
+    "Wait for me on corner."
+   ],
+   "tip": "На розі вулиці — at the corner; in the corner — у куті кімнати. wait FOR someone."
+  },
+  {
+   "t": "Плутані фрази",
+   "ua": "На розі є маленький магазин.",
+   "ok": "There's a small shop on the corner.",
+   "no": [
+    "There's a small shop in the corner.",
+    "There's small shop on corner.",
+    "There's a small shop at corner."
+   ],
+   "tip": "Об'єкт, що стоїть на розі, — on the corner."
+  },
+  {
+   "t": "Плутані фрази",
+   "ua": "Що тобі подарували на день народження?",
+   "ok": "What did you get for your birthday?",
+   "no": [
+    "What did you get to your birthday?",
+    "What did you get at your birthday?",
+    "What you got for your birthday?"
+   ],
+   "tip": "Подарунок — for your birthday; сама подія — on your birthday."
+  },
+  {
+   "t": "Плутані фрази",
+   "ua": "Напишіть, будь ласка, своє ім'я на звороті аркуша.",
+   "ok": "Please write your name on the back of the paper.",
+   "no": [
+    "Please write your name at the back of the paper.",
+    "Please write your name in the back of the paper.",
+    "Please write your name on back of the paper."
+   ],
+   "tip": "Зворот плоского предмета — on the back of; задня частина простору — at the back of."
+  },
+  {
+   "t": "Плутані фрази",
+   "ua": "Він сидів у задній частині автобуса.",
+   "ok": "He was sitting at the back of the bus.",
+   "no": [
+    "He was sitting on the back of the bus.",
+    "He was sitting at the back from the bus.",
+    "He was sitting in back of bus."
+   ],
+   "tip": "Задня частина простору (автобуса, зали, черги) — at the back of."
+  },
+  {
+   "t": "Плутані фрази",
+   "ua": "Не паркуй машину перед нашими воротами.",
+   "ok": "Don't park your car in front of our gate.",
+   "no": [
+    "Don't park your car at front of our gate.",
+    "Don't park your car on front of our gate.",
+    "Don't park your car in front our gate."
+   ],
+   "tip": "Перед чимось — in front of (без «the»)."
+  },
+  {
+   "t": "Плутані фрази",
+   "ua": "Біля передньої частини будинку є сад.",
+   "ok": "There is a garden at the front of the house.",
+   "no": [
+    "There is a garden at front of the house.",
+    "There is a garden in the front the house.",
+    "There is a garden on front of the house."
+   ],
+   "tip": "Передня частина — at the front of (з «the»). «at front of» — помилка."
   }
  ],
  "listening": [
