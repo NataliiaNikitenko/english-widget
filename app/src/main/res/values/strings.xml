@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">English щодня</string>
+    <string name="widget_name">English щодня</string>
+    <string name="widget_desc">5 слів дня, тест на часи, серія днів і статус дня</string>
+</resources>

@@ -1,0 +1,1988 @@
+{
+ "version": "2026-12-16",
+ "trainer": "https://claude.ai/artifact/KWS6v27hUxBeH7HjJiYQpi",
+ "words": [
+  {
+   "w": "aloofness",
+   "p": "n",
+   "ua": "відстороненість, холодна стриманість (син. coldness)",
+   "ex": "His **aloofness** at meetings made new colleagues feel unwelcome.",
+   "exua": "Його **відстороненість** на зустрічах змушувала нових колег почуватися небажаними."
+  },
+  {
+   "w": "apathy",
+   "p": "n",
+   "ua": "апатія, байдужість (apathy towards — байдужість до) (син. unconcern)",
+   "ex": "There was general **apathy** __towards__ the survey, so only a few clients replied.",
+   "exua": "Опитування сприйняли з загальною **байдужістю**, тож відповіли лише кілька клієнтів."
+  },
+  {
+   "w": "blanket",
+   "p": "n",
+   "ua": "ковдра, плед; (перен.) суцільний шар (a blanket of snow — шар снігу)",
+   "ex": "She wrapped her daughter __in__ a warm **blanket** during the power failure.",
+   "exua": "Під час відключення світла вона загорнула доньку в теплу **ковдру**."
+  },
+  {
+   "w": "boarding school",
+   "p": "n phr",
+   "ua": "школа-інтернат",
+   "ex": "He was sent __to__ a **boarding school** at the age of ten.",
+   "exua": "У десять років його віддали до **школи-інтернату**."
+  },
+  {
+   "w": "butcher's",
+   "p": "n",
+   "ua": "м'ясна крамниця, м'ясний магазин (butcher — м'ясник)",
+   "ex": "I bought fresh meat __at__ the **butcher's** on the corner.",
+   "exua": "Я купила свіже м'ясо в **м'ясній крамниці** на розі."
+  },
+  {
+   "w": "carry",
+   "p": "v",
+   "ua": "нести, носити; перевозити; мати при собі",
+   "ex": "Could you help me **carry** these bags __to__ the car?",
+   "exua": "Можеш допомогти мені **віднести** ці сумки до машини?"
+  },
+  {
+   "w": "chores",
+   "p": "n",
+   "ua": "хатні справи, рутинна домашня робота (household chores)",
+   "ex": "Laundry is one of the **chores** I find hardest to put up with.",
+   "exua": "Прання — одна з тих **хатніх справ**, з якими мені найважче миритися."
+  },
+  {
+   "w": "clay",
+   "p": "n",
+   "ua": "глина",
+   "ex": "The children made little animals __out of__ **clay**.",
+   "exua": "Діти зліпили маленьких звіряток із **глини**."
+  },
+  {
+   "w": "coach",
+   "p": "n/v",
+   "ua": "міжміський (туристичний) автобус; тренер; тренувати",
+   "ex": "We took a **coach** __to__ the airport because the trains were cancelled.",
+   "exua": "Ми поїхали до аеропорту **автобусом**, бо поїзди скасували."
+  },
+  {
+   "w": "coldness",
+   "p": "n",
+   "ua": "холодність, холод (у ставленні) (син. aloofness)",
+   "ex": "The **coldness** __in__ her voice revealed that she was upset.",
+   "exua": "**Холодність** у її голосі видала, що вона засмучена."
+  },
+  {
+   "w": "deep buttoning",
+   "p": "n phr",
+   "ua": "каретна стяжка (ґудзики, втоплені в оббивку меблів)",
+   "ex": "The old sofa __with__ **deep buttoning** looked very fancy.",
+   "exua": "Старий диван із **каретною стяжкою** мав дуже вишуканий вигляд."
+  },
+  {
+   "w": "depreciate",
+   "p": "v",
+   "ua": "знецінюватися, втрачати вартість; (бухг.) амортизувати",
+   "ex": "A new car **depreciates** __by__ about 20% in the first year.",
+   "exua": "Нова машина **втрачає** близько 20% **вартості** за перший рік."
+  },
+  {
+   "w": "evolve (evolving)",
+   "p": "v",
+   "ua": "розвиватися, еволюціонувати (evolve into — перетворитися на)",
+   "ex": "Our research methods are constantly **evolving**.",
+   "exua": "Наші методи дослідження постійно **розвиваються**."
+  },
+  {
+   "w": "fed up",
+   "p": "adj",
+   "ua": "(розм.) набридло, «по горло ситий» (be fed up with — набриднути)",
+   "ex": "I'm **fed up** __with__ the hold-ups on the bypass every morning.",
+   "exua": "Мені **набридли** щоранкові затори на об'їзній."
+  },
+  {
+   "w": "futon",
+   "p": "n",
+   "ua": "футон (матрац, який кладуть на підлогу або розкладний каркас)",
+   "ex": "Our guests slept __on__ a **futon** in the living room.",
+   "exua": "Гості спали на **футоні** у вітальні."
+  },
+  {
+   "w": "hang-ups",
+   "p": "n",
+   "ua": "(розм.) заморочки, внутрішні комплекси (have a hang-up about — мати комплекс щодо)",
+   "ex": "She has no **hang-ups** __about__ her appearance.",
+   "exua": "Вона не має жодних **комплексів** щодо своєї зовнішності."
+  },
+  {
+   "w": "headphones",
+   "p": "n",
+   "ua": "навушники",
+   "ex": "I listen to my podcast __through__ **headphones** on the bus.",
+   "exua": "Я слухаю подкаст у **навушниках** в автобусі."
+  },
+  {
+   "w": "hole",
+   "p": "n",
+   "ua": "діра, отвір; яма",
+   "ex": "There's a huge **hole** __in__ the road near the roundabout.",
+   "exua": "На дорозі біля кільця величезна **яма**."
+  },
+  {
+   "w": "immature",
+   "p": "adj",
+   "ua": "незрілий, інфантильний; недозрілий",
+   "ex": "His reaction __to__ the remark was rather **immature**.",
+   "exua": "Його реакція на зауваження була досить **інфантильною**."
+  },
+  {
+   "w": "invincibility",
+   "p": "n",
+   "ua": "незламність, непереможність",
+   "ex": "The team's sense of **invincibility** faded away after the first failure.",
+   "exua": "Відчуття **непереможності** в команди розвіялося після першої невдачі."
+  },
+  {
+   "w": "Invincibility Point (Point of Invincibility)",
+   "p": "n phr",
+   "ua": "Пункт незламності",
+   "ex": "During the long power failure, we charged our phones __at__ the **Invincibility Point**.",
+   "exua": "Під час довгого відключення світла ми заряджали телефони в **Пункті незламності**."
+  },
+  {
+   "w": "invisibility",
+   "p": "n",
+   "ua": "невидимість",
+   "ex": "If I could choose a superpower, it would be **invisibility**.",
+   "exua": "Якби я могла обрати суперсилу, це була б **невидимість**."
+  },
+  {
+   "w": "keen",
+   "p": "adj",
+   "ua": "захоплений, охочий (be keen on — захоплюватися; be keen to — дуже хотіти)",
+   "ex": "My daughter is very **keen** __on__ flying kites.",
+   "exua": "Моя донька дуже **захоплюється** запуском повітряних зміїв."
+  },
+  {
+   "w": "laundry",
+   "p": "n",
+   "ua": "прання; білизна (для прання); пральня (do the laundry — прати)",
+   "ex": "I usually do the **laundry** __on__ Sundays.",
+   "exua": "Я зазвичай **перу** в неділю."
+  },
+  {
+   "w": "levy",
+   "p": "n/v",
+   "ua": "збір, податок; стягувати (податок, збір) (a levy on — збір на)",
+   "ex": "The government imposed a new **levy** __on__ imported cars.",
+   "exua": "Уряд запровадив новий **збір** на імпортні автомобілі."
+  },
+  {
+   "w": "loveseat",
+   "p": "n",
+   "ua": "двомісний диванчик",
+   "ex": "A small **loveseat** fits perfectly __in__ our tiny living room.",
+   "exua": "Маленький **двомісний диванчик** чудово вміщується в нашій крихітній вітальні."
+  },
+  {
+   "w": "marsh",
+   "p": "n",
+   "ua": "болото, драговина",
+   "ex": "The path __across__ the **marsh** was flooded after the rain.",
+   "exua": "Стежку через **болото** затопило після дощу."
+  },
+  {
+   "w": "negligence",
+   "p": "n",
+   "ua": "недбалість, халатність",
+   "ex": "The accident was caused __by__ the driver's **negligence**.",
+   "exua": "Аварію спричинила **недбалість** водія."
+  },
+  {
+   "w": "pastry",
+   "p": "n",
+   "ua": "тісто (пісочне, листкове); випічка, тістечко (порівн. dough, batter)",
+   "ex": "She bought a coffee and a **pastry** __for__ breakfast.",
+   "exua": "Вона купила каву й **тістечко** на сніданок."
+  },
+  {
+   "w": "pity",
+   "p": "n/v",
+   "ua": "жаль; жаліти (it's a pity — шкода, що; feel pity for — жаліти когось)",
+   "ex": "It's a **pity** you missed the meeting — the outcome was unexpected.",
+   "exua": "**Шкода**, що ти пропустила зустріч — результат був несподіваним."
+  },
+  {
+   "w": "port",
+   "p": "n",
+   "ua": "порт (морський); (техн.) роз'єм, порт",
+   "ex": "The ship stayed __in__ **port** for two days because of the storm.",
+   "exua": "Через шторм корабель простояв у **порту** два дні."
+  },
+  {
+   "w": "retire",
+   "p": "v",
+   "ua": "виходити на пенсію; йти у відставку (retire from — піти з)",
+   "ex": "My uncle **retired** __from__ the bank last year.",
+   "exua": "Мій дядько торік **пішов на пенсію** з банку."
+  },
+  {
+   "w": "ridge",
+   "p": "n",
+   "ua": "хребет, гребінь (гори, даху)",
+   "ex": "We walked __along__ the **ridge** and enjoyed the view.",
+   "exua": "Ми йшли **хребтом** і милувалися краєвидом."
+  },
+  {
+   "w": "rolled arms",
+   "p": "n phr",
+   "ua": "заокруглені (завальцьовані) підлокітники",
+   "ex": "I prefer sofas __with__ **rolled arms** — they look more classic.",
+   "exua": "Мені більше подобаються дивани із **заокругленими підлокітниками** — вони виглядають класичніше."
+  },
+  {
+   "w": "sectional sofa",
+   "p": "n phr",
+   "ua": "модульний (кутовий) диван",
+   "ex": "A **sectional sofa** is essential __for__ a big family.",
+   "exua": "**Модульний диван** — необхідна річ для великої родини."
+  },
+  {
+   "w": "sew",
+   "p": "v",
+   "ua": "шити, пришивати (sew on — пришити)",
+   "ex": "Can you **sew** this button back __on__ for me?",
+   "exua": "Можеш **пришити** мені цей ґудзик назад?"
+  },
+  {
+   "w": "shrimp",
+   "p": "n",
+   "ua": "креветка",
+   "ex": "I ordered pasta __with__ **shrimp**.",
+   "exua": "Я замовила пасту з **креветками**."
+  },
+  {
+   "w": "sofa bed",
+   "p": "n phr",
+   "ua": "диван-ліжко",
+   "ex": "We bought a **sofa bed** __for__ guests.",
+   "exua": "Ми купили **диван-ліжко** для гостей."
+  },
+  {
+   "w": "swear",
+   "p": "v",
+   "ua": "клястися, присягатися; лаятися (swear at — лаяти когось; swear to — присягатися в чомусь; swear by — свято вірити в щось)",
+   "ex": "He never **swears** __at__ other drivers, even in a tailback.",
+   "exua": "Він ніколи не **лається** на інших водіїв, навіть у заторі."
+  },
+  {
+   "w": "tapered legs",
+   "p": "n phr",
+   "ua": "звужені донизу ніжки (меблів)",
+   "ex": "The sofa stands __on__ thin **tapered legs**.",
+   "exua": "Диван стоїть на тонких **звужених донизу ніжках**."
+  },
+  {
+   "w": "teddy bear",
+   "p": "n phr",
+   "ua": "плюшевий ведмедик",
+   "ex": "My daughter can't fall asleep __without__ her **teddy bear**.",
+   "exua": "Донька не може заснути без свого **плюшевого ведмедика**."
+  },
+  {
+   "w": "tube",
+   "p": "n",
+   "ua": "трубка, тюбик; (брит., розм.) метро в Лондоні (the Tube)",
+   "ex": "In London, it's quicker to travel __by__ **tube** than by taxi.",
+   "exua": "У Лондоні швидше їздити **метро**, ніж таксі."
+  },
+  {
+   "w": "unconcern",
+   "p": "n",
+   "ua": "байдужість, безтурботність (син. apathy)",
+   "ex": "She listened to the complaint __with__ complete **unconcern**.",
+   "exua": "Вона вислухала скаргу з цілковитою **байдужістю**."
+  },
+  {
+   "w": "via",
+   "p": "prep",
+   "ua": "через (маршрут або спосіб) (син. through, by way of)",
+   "ex": "We drove to Kyiv **via** the bypass to avoid the tailback.",
+   "exua": "Ми поїхали до Києва **через** об'їзну, щоб оминути затор."
+  },
+  {
+   "w": "wrinkled",
+   "p": "adj",
+   "ua": "зморщений, зморшкуватий; зім'ятий",
+   "ex": "Her **wrinkled** face lit up __with__ a smile.",
+   "exua": "Її **зморшкувате** обличчя засяяло усмішкою."
+  },
+  {
+   "w": "about to (be about to)",
+   "p": "phr",
+   "ua": "ось-ось, от-от (зробити щось); збиратися щось зробити",
+   "ex": "The meeting is **about to** start, so please switch off your phone.",
+   "exua": "Зустріч **ось-ось** почнеться, тож вимкніть, будь ласка, телефон."
+  },
+  {
+   "w": "accurate",
+   "p": "adj",
+   "ua": "точний, правильний, вірний",
+   "ex": "Her **accurate** estimate of the costs helped us avoid a lot of issues.",
+   "exua": "Її **точний** підрахунок витрат допоміг нам уникнути багатьох проблем."
+  },
+  {
+   "w": "aim",
+   "p": "v/n",
+   "ua": "мати на меті, прагнути; цілитися; мета, ціль",
+   "ex": "We **aim** to finish the assignment by Friday.",
+   "exua": "Ми **маємо на меті** закінчити завдання до п'ятниці."
+  },
+  {
+   "w": "aligned",
+   "p": "adj/v",
+   "ua": "вирівняний; узгоджений (з чимось)",
+   "ex": "Our plans are finally **aligned** with the client's expectations.",
+   "exua": "Наші плани нарешті **узгоджені** з очікуваннями клієнта."
+  },
+  {
+   "w": "the all-clear",
+   "p": "n",
+   "ua": "відбій, сигнал про відсутність небезпеки",
+   "ex": "Police gave **the all-clear** after checking the suspicious package.",
+   "exua": "Поліція дала **відбій** після перевірки підозрілого пакунка."
+  },
+  {
+   "w": "allow",
+   "p": "v",
+   "ua": "дозволяти",
+   "ex": "My manager **allowed** me to work from home when the power failure hit the office.",
+   "exua": "Керівник **дозволив** мені працювати з дому, коли в офісі зникло світло."
+  },
+  {
+   "w": "ambiguous",
+   "p": "adj",
+   "ua": "неоднозначний, двозначний, незрозумілий",
+   "ex": "His answer was so **ambiguous** that nobody knew what he really intended.",
+   "exua": "Його відповідь була такою **неоднозначною**, що ніхто не зрозумів, що він насправді мав на увазі."
+  },
+  {
+   "w": "amusement park",
+   "p": "n",
+   "ua": "парк розваг, атракціони",
+   "ex": "We spent the whole day at the **amusement park**, even though it was raining.",
+   "exua": "Ми провели цілий день у **парку розваг**, хоча йшов дощ."
+  },
+  {
+   "w": "annoyed",
+   "p": "adj",
+   "ua": "роздратований, знервований",
+   "ex": "I was **annoyed** with him about the long tailback — he chose the route.",
+   "exua": "Я була **роздратована** на нього через довгий затор — це він обрав маршрут."
+  },
+  {
+   "w": "annoying",
+   "p": "adj",
+   "ua": "дратівливий, набридливий",
+   "ex": "It's really **annoying** when people complain about everything.",
+   "exua": "Дуже **дратує**, коли люди скаржаться на все."
+  },
+  {
+   "w": "appeal",
+   "p": "n/v",
+   "ua": "апеляція; привабливість; звертатися з проханням",
+   "ex": "The police **appealed** to drivers for patience during the hold-ups.",
+   "exua": "Поліція **звернулася** до водіїв із проханням про терпіння під час заторів."
+  },
+  {
+   "w": "appearance",
+   "p": "n",
+   "ua": "зовнішній вигляд; поява",
+   "ex": "Don't judge people by their **appearance** — it can be distorted.",
+   "exua": "Не суди людей за **зовнішнім виглядом** — він може вводити в оману."
+  },
+  {
+   "w": "approach",
+   "p": "n/v",
+   "ua": "підхід, метод; наближатися; звертатися",
+   "ex": "I like her **approach** to problems: calm, precise and truthful.",
+   "exua": "Мені подобається її **підхід** до проблем: спокійний, точний і чесний."
+  },
+  {
+   "w": "aspire",
+   "p": "v",
+   "ua": "прагнути, мати амбіції (aspire to — прагнути до) (син. strive)",
+   "ex": "She **aspires** to a C1 level by next year.",
+   "exua": "Вона **прагне** досягти рівня C1 до наступного року."
+  },
+  {
+   "w": "assess",
+   "p": "v",
+   "ua": "оцінювати, давати оцінку",
+   "ex": "The insurance company will **assess** the damage to my car tomorrow.",
+   "exua": "Страхова компанія завтра **оцінить** пошкодження моєї машини."
+  },
+  {
+   "w": "assignment",
+   "p": "n",
+   "ua": "завдання, доручення; призначення",
+   "ex": "She finished the **assignment** on time and even helped a colleague with his.",
+   "exua": "Вона вчасно виконала **завдання** і навіть допомогла колезі з його."
+  },
+  {
+   "w": "assume",
+   "p": "v",
+   "ua": "припускати, вважати (без доказів)",
+   "ex": "We **assumed** that clients wanted more features, but we were wrong.",
+   "exua": "Ми **припускали**, що клієнти хочуть більше функцій, але помилялися."
+  },
+  {
+   "w": "attentively",
+   "p": "adv",
+   "ua": "уважно",
+   "ex": "The team listened **attentively** to every client's story.",
+   "exua": "Команда **уважно** слухала історію кожного клієнта."
+  },
+  {
+   "w": "available",
+   "p": "adj",
+   "ua": "доступний, наявний, вільний",
+   "ex": "Is the manager **available** for a quick meeting on Monday?",
+   "exua": "Чи **вільний** керівник для короткої зустрічі в понеділок?"
+  },
+  {
+   "w": "avoid",
+   "p": "v",
+   "ua": "уникати, запобігати",
+   "ex": "Take the bypass if you want to **avoid** the tailback in the city centre.",
+   "exua": "Їдь об'їзною, якщо хочеш **уникнути** затору в центрі міста."
+  },
+  {
+   "w": "avoidance",
+   "p": "n",
+   "ua": "уникнення, запобігання",
+   "ex": "Constant **avoidance** of difficult conversations only makes issues bigger.",
+   "exua": "Постійне **уникнення** складних розмов лише збільшує проблеми."
+  },
+  {
+   "w": "aware",
+   "p": "adj",
+   "ua": "обізнаний, свідомий, поінформований",
+   "ex": "Were you **aware** of the consequences before you signed it?",
+   "exua": "Ти **знала** про наслідки, перш ніж це підписати?"
+  },
+  {
+   "w": "bagel",
+   "p": "n",
+   "ua": "бублик (кільцеподібна булочка)",
+   "ex": "I grabbed a **bagel** for breakfast and ate it in the car.",
+   "exua": "Я схопила **бублик** на сніданок і з'їла його в машині."
+  },
+  {
+   "w": "bargaining",
+   "p": "n/v",
+   "ua": "торг, переговори; торгуватися",
+   "ex": "After a lot of **bargaining** with the dealer, I got a better price.",
+   "exua": "Після довгого **торгу** з дилером я отримала кращу ціну."
+  },
+  {
+   "w": "batter",
+   "p": "n",
+   "ua": "рідке тісто (для млинців, оладок, кексів; для кляру)",
+   "ex": "Pour the **batter** into a hot pan and wait for bubbles.",
+   "exua": "Вилий **тісто** на гарячу сковорідку і зачекай, доки з'являться бульбашки."
+  },
+  {
+   "w": "belongings",
+   "p": "n",
+   "ua": "особисті речі, пожитки (син. possessions)",
+   "ex": "Please take all your **belongings** with you when you leave the train.",
+   "exua": "Будь ласка, заберіть усі свої **речі**, коли виходите з поїзда."
+  },
+  {
+   "w": "borrow",
+   "p": "v",
+   "ua": "позичати (брати в борг)",
+   "ex": "Can I **borrow** your charger from you for an hour?",
+   "exua": "Можна **позичити** в тебе зарядку на годину?"
+  },
+  {
+   "w": "bother",
+   "p": "v/n",
+   "ua": "турбувати, набридати; клопіт, метушня",
+   "ex": "Sorry to **bother** you with this, but have you seen my keys?",
+   "exua": "Вибач, що **турбую** тебе цим, але ти не бачила моїх ключів?"
+  },
+  {
+   "w": "brew",
+   "p": "v/n",
+   "ua": "заварювати (чай, пиво); назрівати (про проблему, бурю)",
+   "ex": "I could feel trouble **brewing** between the two teams.",
+   "exua": "Я відчувала, що між двома командами **назріває** конфлікт."
+  },
+  {
+   "w": "bridle",
+   "p": "n/v",
+   "ua": "вуздечка; стримувати, приборкувати",
+   "ex": "He **bridled** at the offensive comment but stayed polite.",
+   "exua": "Його **обурив** образливий коментар, але він залишився ввічливим."
+  },
+  {
+   "w": "broad",
+   "p": "adj",
+   "ua": "широкий, просторий; загальний",
+   "ex": "The course gives you a **broad** overview of English tenses.",
+   "exua": "Курс дає **загальний** огляд англійських часів."
+  },
+  {
+   "w": "bypass",
+   "p": "n",
+   "ua": "об'їзна дорога, обхід",
+   "ex": "Traffic was crawling along the **bypass** for an hour.",
+   "exua": "Транспорт годину повз **об'їзною дорогою**."
+  },
+  {
+   "w": "carriageway",
+   "p": "n",
+   "ua": "проїзна частина (дороги)",
+   "ex": "Debris was scattered across the whole **carriageway**.",
+   "exua": "Уламки були розкидані по всій **проїзній частині**."
+  },
+  {
+   "w": "certain",
+   "p": "adj",
+   "ua": "певний, впевнений; деякий, певний (про кількість)",
+   "ex": "I'm not **certain** about the outcome, but I reckon it'll be fine.",
+   "exua": "Я не **впевнена** в результаті, але гадаю, все буде добре."
+  },
+  {
+   "w": "charger",
+   "p": "n",
+   "ua": "зарядний пристрій, зарядка",
+   "ex": "I left my **charger** at home, so my phone died by lunchtime.",
+   "exua": "Я залишила **зарядку** вдома, тож телефон розрядився до обіду."
+  },
+  {
+   "w": "cherry-picking",
+   "p": "n",
+   "ua": "вибіркове використання лише зручних фактів («вибирання вишеньок»)",
+   "ex": "Choosing only positive quotes from interviews is **cherry-picking**, not research.",
+   "exua": "Обирати з інтерв'ю лише позитивні цитати — це **вибирання зручних фактів**, а не дослідження."
+  },
+  {
+   "w": "closure",
+   "p": "n",
+   "ua": "закриття, завершення; відчуття завершеності",
+   "ex": "The road **closure** lasted until police gave the all-clear.",
+   "exua": "**Перекриття** дороги тривало, доки поліція не дала відбій."
+  },
+  {
+   "w": "clueless",
+   "p": "adj",
+   "ua": "безпорадний, що не має уявлення",
+   "ex": "I was completely **clueless** about cars until my dad explained the basics.",
+   "exua": "Я зовсім **не мала уявлення** про машини, доки тато не пояснив основ."
+  },
+  {
+   "w": "cogitate",
+   "p": "v",
+   "ua": "глибоко розмірковувати, обдумувати (книжн./жарт.) (син. ponder)",
+   "ex": "He sat in the car, **cogitating** on the dealer's offer.",
+   "exua": "Він сидів у машині, **обмірковуючи** пропозицію дилера."
+  },
+  {
+   "w": "commence",
+   "p": "v",
+   "ua": "розпочинати(ся) (офіц.) (син. begin, start)",
+   "ex": "Boarding is about to **commence** at gate 12.",
+   "exua": "Посадка ось-ось **розпочнеться** біля виходу 12."
+  },
+  {
+   "w": "commissioned",
+   "p": "adj/v",
+   "ua": "уповноважений; введений в експлуатацію",
+   "ex": "The report was **commissioned** by the bank to assess the risks.",
+   "exua": "Звіт **замовив** банк, щоб оцінити ризики."
+  },
+  {
+   "w": "complain",
+   "p": "v",
+   "ua": "скаржитися, нарікати",
+   "ex": "Drivers **complained** to the police about the lack of information.",
+   "exua": "Водії **скаржилися** поліції на брак інформації."
+  },
+  {
+   "w": "complaint",
+   "p": "n",
+   "ua": "скарга, претензія",
+   "ex": "I made a **complaint** about the service, but they hardly reacted.",
+   "exua": "Я подала **скаргу** на обслуговування, але вони майже не відреагували."
+  },
+  {
+   "w": "conjure (up)",
+   "p": "v phr",
+   "ua": "викликати в уяві (образ); створювати ніби з нічого, чаклувати",
+   "ex": "The smell of bagels **conjures up** memories of my childhood.",
+   "exua": "Запах бубликів **викликає** спогади про моє дитинство."
+  },
+  {
+   "w": "conscious",
+   "p": "adj",
+   "ua": "свідомий, усвідомлений; притомний",
+   "ex": "She's very **conscious** of her appearance in meetings.",
+   "exua": "Вона дуже **уважна** до свого вигляду на зустрічах."
+  },
+  {
+   "w": "consequences",
+   "p": "n",
+   "ua": "наслідки, результати, наслідування",
+   "ex": "Had I known about the **consequences**, I would never have agreed.",
+   "exua": "Якби я знала про **наслідки**, ніколи б не погодилася."
+  },
+  {
+   "w": "consumption",
+   "p": "n",
+   "ua": "споживання, використання",
+   "ex": "This car's fuel **consumption** is lower than I expected.",
+   "exua": "**Витрата** пального в цієї машини нижча, ніж я очікувала."
+  },
+  {
+   "w": "contemplate",
+   "p": "v",
+   "ua": "обмірковувати, розглядати можливість; споглядати",
+   "ex": "I'm **contemplating** a move to another city.",
+   "exua": "Я **розглядаю можливість** переїзду в інше місто."
+  },
+  {
+   "w": "contribution",
+   "p": "n",
+   "ua": "внесок, вклад; пожертвування",
+   "ex": "Thank you for your **contribution** to the project.",
+   "exua": "Дякуємо за ваш **внесок** у проєкт."
+  },
+  {
+   "w": "crawling",
+   "p": "adj/v",
+   "ua": "що повзе; дуже повільно рухається (про транспорт)",
+   "ex": "We've been **crawling** along this road for forty minutes.",
+   "exua": "Ми вже сорок хвилин **повземо** цією дорогою."
+  },
+  {
+   "w": "crow",
+   "p": "n/v",
+   "ua": "ворона; кричати (про півня); хвалитися",
+   "ex": "He keeps **crowing** about his new car to everyone at work.",
+   "exua": "Він постійно **хвалиться** своєю новою машиною всім на роботі."
+  },
+  {
+   "w": "crucial",
+   "p": "adj",
+   "ua": "вирішальний, ключовий, критично важливий",
+   "ex": "Reliable data is **crucial** for an accurate estimate.",
+   "exua": "Надійні дані **критично важливі** для точного підрахунку."
+  },
+  {
+   "w": "crystallise (crystallize)",
+   "p": "v",
+   "ua": "викристалізовуватися, набувати чіткої форми (про думку, план)",
+   "ex": "After weeks of doubts, my plan finally **crystallised**.",
+   "exua": "Після тижнів сумнівів мій план нарешті **викристалізувався**."
+  },
+  {
+   "w": "damage",
+   "p": "n/v",
+   "ua": "збиток, шкода, пошкодження; завдавати шкоди",
+   "ex": "The storm caused serious **damage** to the roof.",
+   "exua": "Шторм завдав серйозної **шкоди** даху."
+  },
+  {
+   "w": "dare",
+   "p": "v/n",
+   "ua": "наважуватися, сміти; виклик",
+   "ex": "How **dare** you speak to me like that!",
+   "exua": "Як ти **смієш** так зі мною розмовляти!"
+  },
+  {
+   "w": "daunting",
+   "p": "adj",
+   "ua": "лякаючий, що викликає страх; непосильний (син. intimidating)",
+   "ex": "Buying a car on my own seemed a **daunting** task.",
+   "exua": "Купити машину самостійно здавалося **лякаючим** завданням."
+  },
+  {
+   "w": "debris",
+   "p": "n",
+   "ua": "уламки, залишки, сміття",
+   "ex": "The road was covered with **debris** after the pile-up.",
+   "exua": "Після масової аварії дорогу вкривали **уламки**."
+  },
+  {
+   "w": "deplete",
+   "p": "v",
+   "ua": "вичерпувати, виснажувати, зменшувати запаси",
+   "ex": "Repairs have **depleted** my savings by almost half.",
+   "exua": "Ремонт **зменшив** мої заощадження майже вдвічі."
+  },
+  {
+   "w": "desire",
+   "p": "n/v",
+   "ua": "бажання, прагнення; бажати, хотіти",
+   "ex": "She has a strong **desire** for independence.",
+   "exua": "У неї сильне **прагнення** до незалежності."
+  },
+  {
+   "w": "dignity",
+   "p": "n",
+   "ua": "гідність, честь, повага до себе",
+   "ex": "He accepted the humiliation with quiet **dignity**.",
+   "exua": "Він сприйняв приниження з тихою **гідністю**."
+  },
+  {
+   "w": "disadvantage",
+   "p": "n",
+   "ua": "недолік, невигода, перешкода",
+   "ex": "The main **disadvantage** of this car is its fuel consumption.",
+   "exua": "Головний **недолік** цієї машини — витрата пального."
+  },
+  {
+   "w": "disadvantaged",
+   "p": "adj",
+   "ua": "знедолений, соціально незахищений",
+   "ex": "The charity supports **disadvantaged** children and orphans in the region.",
+   "exua": "Благодійна організація підтримує **соціально незахищених** дітей і сиріт у регіоні."
+  },
+  {
+   "w": "disappointed",
+   "p": "adj",
+   "ua": "розчарований, засмучений",
+   "ex": "I was **disappointed** with the outcome of the meeting.",
+   "exua": "Я була **розчарована** результатом зустрічі."
+  },
+  {
+   "w": "distorted",
+   "p": "adj",
+   "ua": "спотворений, викривлений",
+   "ex": "The figures in the report were **distorted** to hide the fraud.",
+   "exua": "Цифри у звіті були **спотворені**, щоб приховати шахрайство."
+  },
+  {
+   "w": "diversions",
+   "p": "n",
+   "ua": "об'їзди, відхилення від маршруту",
+   "ex": "**Diversions** are in place until the road is cleared.",
+   "exua": "**Об'їзди** діятимуть, доки дорогу не розчистять."
+  },
+  {
+   "w": "dough",
+   "p": "n",
+   "ua": "тісто (густе, яке місять: для хліба, піци, вареників)",
+   "ex": "Leave the **dough** to rise for an hour in a warm place.",
+   "exua": "Залиш **тісто** підходити на годину в теплому місці."
+  },
+  {
+   "w": "draft",
+   "p": "v/n",
+   "ua": "складати чернетку; чернетка",
+   "ex": "She **drafted** a short summary of the interview.",
+   "exua": "Вона **склала чернетку** короткого підсумку інтерв'ю."
+  },
+  {
+   "w": "driver shortage",
+   "p": "n phr",
+   "ua": "нестача водіїв, дефіцит водіїв",
+   "ex": "Because of the **driver shortage**, several lorries were stuck at the depot.",
+   "exua": "Через **нестачу водіїв** кілька вантажівок застрягли на базі."
+  },
+  {
+   "w": "efficiently",
+   "p": "adv",
+   "ua": "ефективно, продуктивно, раціонально",
+   "ex": "She dealt with the complaint quickly and **efficiently**.",
+   "exua": "Вона швидко й **ефективно** розібралася зі скаргою."
+  },
+  {
+   "w": "encounter",
+   "p": "v/n",
+   "ua": "зустрічати, наштовхуватися; зустріч, зіткнення",
+   "ex": "We **encountered** a few issues with the new software.",
+   "exua": "Ми **зіткнулися** з кількома проблемами в новій програмі."
+  },
+  {
+   "w": "encourage",
+   "p": "v",
+   "ua": "заохочувати, підбадьорювати",
+   "ex": "My tutor **encourages** me to speak without hesitating.",
+   "exua": "Моя викладачка **заохочує** мене говорити, не вагаючись."
+  },
+  {
+   "w": "endeavour (endeavor)",
+   "p": "v/n",
+   "ua": "намагатися, докладати зусиль; зусилля, починання (син. strive)",
+   "ex": "We will **endeavour** to deal with your complaint quickly.",
+   "exua": "Ми **докладемо зусиль**, щоб швидко розглянути вашу скаргу."
+  },
+  {
+   "w": "enough",
+   "p": "adj/adv",
+   "ua": "достатньо, досить",
+   "ex": "Is there **enough** time for a coffee before the meeting?",
+   "exua": "Чи є **достатньо** часу на каву перед зустріччю?"
+  },
+  {
+   "w": "equality",
+   "p": "n",
+   "ua": "рівність",
+   "ex": "They fight for **equality** between men and women.",
+   "exua": "Вони борються за **рівність** між чоловіками й жінками."
+  },
+  {
+   "w": "essential",
+   "p": "adj/n",
+   "ua": "необхідний, суттєвий, основний; головне",
+   "ex": "A reliable charger is **essential** for a long trip.",
+   "exua": "Надійна зарядка **необхідна** в довгій поїздці."
+  },
+  {
+   "w": "estimate",
+   "p": "v/n",
+   "ua": "оцінювати, підраховувати; оцінка, кошторис",
+   "ex": "The dealer gave me an **estimate** for the insurance.",
+   "exua": "Дилер дав мені **розрахунок** вартості страховки."
+  },
+  {
+   "w": "evacuated",
+   "p": "adj/v",
+   "ua": "евакуйований; евакуювати",
+   "ex": "The whole area was **evacuated** because of a suspicious package.",
+   "exua": "Усю територію **евакуювали** через підозрілий пакунок."
+  },
+  {
+   "w": "even",
+   "p": "adv/adj",
+   "ua": "навіть; рівний, однаковий",
+   "ex": "I can't **even** fathom why they closed the road.",
+   "exua": "Я **навіть** не можу збагнути, чому перекрили дорогу."
+  },
+  {
+   "w": "exceed",
+   "p": "v",
+   "ua": "перевищувати, перевершувати",
+   "ex": "The final cost **exceeded** our estimate by 20%.",
+   "exua": "Кінцева вартість **перевищила** наш кошторис на 20%."
+  },
+  {
+   "w": "expand",
+   "p": "v",
+   "ua": "розширювати(ся), збільшувати(ся)",
+   "ex": "Clara decided to **expand** her business into laundry services.",
+   "exua": "Клара вирішила **розширити** бізнес, додавши послуги прання."
+  },
+  {
+   "w": "expect",
+   "p": "v",
+   "ua": "очікувати, сподіватися",
+   "ex": "I didn't **expect** such kindness from a stranger.",
+   "exua": "Я не **очікувала** такої доброти від незнайомця."
+  },
+  {
+   "w": "explicit",
+   "p": "adj",
+   "ua": "явний, чіткий, прямий; конкретний",
+   "ex": "The instructions were **explicit** about what we should avoid.",
+   "exua": "Інструкції були **чіткими** щодо того, чого нам слід уникати."
+  },
+  {
+   "w": "extant",
+   "p": "adj",
+   "ua": "існуючий, що зберігся (до нашого часу)",
+   "ex": "Only a few of his letters are still **extant**.",
+   "exua": "Лише кілька його листів **збереглися** донині."
+  },
+  {
+   "w": "fade away",
+   "p": "v phr",
+   "ua": "зникати, згасати, розсіюватися",
+   "ex": "Over time, my doubts about the decision **faded away**.",
+   "exua": "З часом мої сумніви щодо рішення **розвіялися**."
+  },
+  {
+   "w": "fairly",
+   "p": "adv",
+   "ua": "досить, доволі; справедливо",
+   "ex": "The survey results were **fairly** clear, so we moved on to the next step.",
+   "exua": "Результати опитування були **досить** зрозумілими, тож ми перейшли до наступного кроку."
+  },
+  {
+   "w": "fancy",
+   "p": "adj/v/n",
+   "ua": "вигадливий, вишуканий; мати бажання, подобатися; фантазія",
+   "ex": "Do you **fancy** going to the amusement park on Saturday?",
+   "exua": "**Хочеш** піти в парк розваг у суботу?"
+  },
+  {
+   "w": "fathom",
+   "p": "v",
+   "ua": "збагнути, осягнути (часто: can't fathom — не можу збагнути)",
+   "ex": "I can't **fathom** why he borrowed money from scammers.",
+   "exua": "Не можу **збагнути**, навіщо він позичив гроші в шахраїв."
+  },
+  {
+   "w": "fence",
+   "p": "n/v",
+   "ua": "паркан, огорожа; фехтувати",
+   "ex": "The lorry crashed into the **fence** next to the shed.",
+   "exua": "Вантажівка врізалася в **паркан** біля сараю."
+  },
+  {
+   "w": "flowing freely",
+   "p": "v phr",
+   "ua": "вільно рухатися, без перешкод",
+   "ex": "After the all-clear, traffic was **flowing freely** again.",
+   "exua": "Після відбою транспорт знову **рухався вільно**."
+  },
+  {
+   "w": "fond of (be fond of)",
+   "p": "phr",
+   "ua": "любити, мати симпатію до",
+   "ex": "He is very **fond of** his old spreadsheet.",
+   "exua": "Він дуже **любить** свою стару таблицю."
+  },
+  {
+   "w": "fraud",
+   "p": "n",
+   "ua": "шахрайство, обман, фальсифікація",
+   "ex": "Scammers were arrested for insurance **fraud**.",
+   "exua": "Шахраїв заарештували за страхове **шахрайство**."
+  },
+  {
+   "w": "frequent",
+   "p": "adj",
+   "ua": "частий, регулярний",
+   "ex": "She's a **frequent** visitor to our office.",
+   "exua": "Вона **часта** гостя в нашому офісі."
+  },
+  {
+   "w": "grieving",
+   "p": "adj/v",
+   "ua": "скорботний; переживати втрату, горювати",
+   "ex": "The family is still **grieving** for their uncle.",
+   "exua": "Родина досі **сумує** за дядьком."
+  },
+  {
+   "w": "guilty",
+   "p": "adj",
+   "ua": "винний, відчуває провину",
+   "ex": "I feel **guilty** about forgetting her birthday.",
+   "exua": "Я почуваюся **винною**, що забула про її день народження."
+  },
+  {
+   "w": "hedge",
+   "p": "n/v",
+   "ua": "живопліт; ухилятися від прямої відповіді; страхувати (ризики)",
+   "ex": "Buying insurance is a way to **hedge** against unexpected damage.",
+   "exua": "Купівля страховки — це спосіб **застрахуватися** від несподіваної шкоди."
+  },
+  {
+   "w": "hesitate",
+   "p": "v",
+   "ua": "вагатися, коливатися, не наважуватися",
+   "ex": "Don't **hesitate** to call me if you encounter any issues.",
+   "exua": "Не **вагайся** телефонувати мені, якщо виникнуть проблеми."
+  },
+  {
+   "w": "hold-ups",
+   "p": "n",
+   "ua": "затримки, затори",
+   "ex": "There are long **hold-ups** on the northbound carriageway.",
+   "exua": "На проїзній частині в північному напрямку великі **затримки**."
+  },
+  {
+   "w": "hone",
+   "p": "v",
+   "ua": "відточувати, вдосконалювати (навичку, вміння)",
+   "ex": "I'm **honing** my speaking skills with a tutor.",
+   "exua": "Я **відточую** розмовні навички з викладачкою."
+  },
+  {
+   "w": "humiliation",
+   "p": "n",
+   "ua": "приниження, образа, ганьба",
+   "ex": "She felt deep **humiliation** in front of her colleagues.",
+   "exua": "Вона відчула глибоке **приниження** перед колегами."
+  },
+  {
+   "w": "inappropriate",
+   "p": "adj",
+   "ua": "недоречний, недоладний",
+   "ex": "His joke was **inappropriate** for a business meeting.",
+   "exua": "Його жарт був **недоречним** для ділової зустрічі."
+  },
+  {
+   "w": "insight",
+   "p": "n",
+   "ua": "розуміння, інсайт",
+   "ex": "The interview gave us a real **insight** into clients' daily work.",
+   "exua": "Інтерв'ю дало нам справжнє **розуміння** щоденної роботи клієнтів."
+  },
+  {
+   "w": "instead",
+   "p": "adv",
+   "ua": "замість цього, натомість",
+   "ex": "Let's take the bypass **instead** of waiting in the tailback.",
+   "exua": "Поїдьмо об'їзною **замість того**, щоб стояти в заторі."
+  },
+  {
+   "w": "insurance",
+   "p": "n",
+   "ua": "страхування, страховий поліс",
+   "ex": "How much is car **insurance** for a new driver?",
+   "exua": "Скільки коштує автомобільна **страховка** для водія-початківця?"
+  },
+  {
+   "w": "intended",
+   "p": "adj",
+   "ua": "призначений (для), навмисний",
+   "ex": "The course is **intended** for B2 learners.",
+   "exua": "Курс **призначений** для студентів рівня B2."
+  },
+  {
+   "w": "intention",
+   "p": "n",
+   "ua": "намір, задум, ціль",
+   "ex": "I have no **intention** of selling my car.",
+   "exua": "Я не маю **наміру** продавати свою машину."
+  },
+  {
+   "w": "intimidating",
+   "p": "adj",
+   "ua": "лякаючий, що змушує почуватися невпевнено (син. daunting)",
+   "ex": "Speaking in front of managers can be **intimidating**.",
+   "exua": "Виступати перед керівниками буває **лячно**."
+  },
+  {
+   "w": "issues",
+   "p": "n",
+   "ua": "проблеми, питання",
+   "ex": "We had some **issues** with the charger during the trip.",
+   "exua": "У поїздці в нас були **проблеми** із зарядкою."
+  },
+  {
+   "w": "kite",
+   "p": "n",
+   "ua": "повітряний змій; шуліка (птах)",
+   "ex": "The children were flying a **kite** in the park.",
+   "exua": "Діти запускали **повітряного змія** в парку."
+  },
+  {
+   "w": "lorry",
+   "p": "n",
+   "ua": "вантажівка (брит.)",
+   "ex": "A **lorry** shed its load on the carriageway.",
+   "exua": "**Вантажівка** розсипала вантаж на проїзній частині."
+  },
+  {
+   "w": "minor",
+   "p": "adj/n",
+   "ua": "незначний, другорядний, малий; неповнолітній",
+   "ex": "It was only a **minor** accident, but it caused huge hold-ups.",
+   "exua": "Це була лише **незначна** аварія, але вона спричинила величезні затори."
+  },
+  {
+   "w": "mull (over)",
+   "p": "v phr",
+   "ua": "обмірковувати, довго зважувати (син. ponder, muse)",
+   "ex": "I need some time to **mull over** your suggestions.",
+   "exua": "Мені потрібен час, щоб **обміркувати** твої пропозиції."
+  },
+  {
+   "w": "muse",
+   "p": "v/n",
+   "ua": "задумливо розмірковувати, мріяти; муза",
+   "ex": "She **mused** about what life would be like by the sea.",
+   "exua": "Вона **мріяла** про те, яким було б життя біля моря."
+  },
+  {
+   "w": "negotiate",
+   "p": "v",
+   "ua": "вести переговори, домовлятися, обговорювати",
+   "ex": "We **negotiated** with the dealer for two hours.",
+   "exua": "Ми дві години **домовлялися** з дилером."
+  },
+  {
+   "w": "noodle (on)",
+   "p": "v phr",
+   "ua": "(розм.) неформально обмірковувати, «крутити в голові»",
+   "ex": "Let me **noodle** on that idea for a day or two.",
+   "exua": "Дай мені день-два **покрутити** цю ідею в голові."
+  },
+  {
+   "w": "northbound carriageway",
+   "p": "n phr",
+   "ua": "проїзна частина в північному напрямку",
+   "ex": "The pile-up closed the **northbound carriageway** for three hours.",
+   "exua": "Масова аварія закрила **проїзну частину в північному напрямку** на три години."
+  },
+  {
+   "w": "obtain",
+   "p": "v",
+   "ua": "отримувати, здобувати, набувати",
+   "ex": "You need to **obtain** permission from your manager first.",
+   "exua": "Спершу треба **отримати** дозвіл від керівника."
+  },
+  {
+   "w": "obvious",
+   "p": "adj",
+   "ua": "очевидний",
+   "ex": "It was **obvious** to everyone that the button was hard to find.",
+   "exua": "Усім було **очевидно**, що кнопку важко знайти."
+  },
+  {
+   "w": "occurring",
+   "p": "v",
+   "ua": "той, що відбувається; зустрічатися, траплятися",
+   "ex": "Power failures are **occurring** more often in winter.",
+   "exua": "Взимку відключення світла **трапляються** частіше."
+  },
+  {
+   "w": "offensive",
+   "p": "adj",
+   "ua": "образливий; наступальний",
+   "ex": "His comment wasn't **offensive**, but it wasn't kind to her either.",
+   "exua": "Його коментар не був **образливим**, але й добрим до неї теж не був."
+  },
+  {
+   "w": "on behalf of",
+   "p": "prep phr",
+   "ua": "від імені (когось); в інтересах (когось)",
+   "ex": "I'm writing **on behalf of** my team to thank you for your help.",
+   "exua": "Пишу **від імені** своєї команди, щоб подякувати вам за допомогу."
+  },
+  {
+   "w": "orphans",
+   "p": "n",
+   "ua": "сироти",
+   "ex": "Her uncle secretly helped **orphans** in a shelter on the edge of town.",
+   "exua": "Її дядько таємно допомагав **сиротам** у притулку на околиці міста."
+  },
+  {
+   "w": "outcome",
+   "p": "n",
+   "ua": "результат, підсумок, наслідок",
+   "ex": "We're waiting for the **outcome** of the negotiations.",
+   "exua": "Ми чекаємо на **результат** переговорів."
+  },
+  {
+   "w": "overlook",
+   "p": "v",
+   "ua": "не помітити, оминути увагою",
+   "ex": "We mustn't **overlook** feedback from small clients.",
+   "exua": "Нам не можна **оминати увагою** відгуки від малих клієнтів."
+  },
+  {
+   "w": "overwhelming",
+   "p": "adj",
+   "ua": "переважний, нездоланний; приголомшливий",
+   "ex": "The support from the community was **overwhelming**.",
+   "exua": "Підтримка громади була **приголомшливою**."
+  },
+  {
+   "w": "percolate",
+   "p": "v",
+   "ua": "просочуватися; поступово поширюватися, дозрівати (про ідею)",
+   "ex": "The news slowly **percolated** through the company.",
+   "exua": "Новина повільно **поширилася** компанією."
+  },
+  {
+   "w": "perk",
+   "p": "n",
+   "ua": "привілей, пільга, бонус, додаткова перевага",
+   "ex": "Free parking is one of the **perks** of this job.",
+   "exua": "Безкоштовне паркування — один із **бонусів** цієї роботи."
+  },
+  {
+   "w": "picture",
+   "p": "v/n",
+   "ua": "уявляти; картина, зображення, фото",
+   "ex": "Can you **picture** me in a little hatchback?",
+   "exua": "Можеш **уявити** мене в маленькому хетчбеку?"
+  },
+  {
+   "w": "pile-up",
+   "p": "n",
+   "ua": "масова аварія, зіткнення багатьох авто",
+   "ex": "Ten cars were involved in the **pile-up** on the M40.",
+   "exua": "У **масовій аварії** на M40 постраждали десять машин."
+  },
+  {
+   "w": "politely",
+   "p": "adv",
+   "ua": "ввічливо, чемно",
+   "ex": "She **politely** asked him for an explanation.",
+   "exua": "Вона **ввічливо** попросила в нього пояснень."
+  },
+  {
+   "w": "ponder",
+   "p": "v",
+   "ua": "розмірковувати, обдумувати (син. mull over, contemplate)",
+   "ex": "She **pondered** over the consequences of her decision.",
+   "exua": "Вона **розмірковувала** над наслідками свого рішення."
+  },
+  {
+   "w": "possessions",
+   "p": "n",
+   "ua": "майно, власність, особисті речі (син. belongings)",
+   "ex": "The storm destroyed most of their **possessions**.",
+   "exua": "Шторм знищив більшу частину їхнього **майна**."
+  },
+  {
+   "w": "postponed",
+   "p": "adj/v",
+   "ua": "відкладений; відкладати (на потім)",
+   "ex": "The meeting was **postponed** until Friday because of the hold-ups.",
+   "exua": "Зустріч **перенесли** на п'ятницю через затори."
+  },
+  {
+   "w": "power failure",
+   "p": "n",
+   "ua": "відключення електроенергії",
+   "ex": "A **power failure** switched off the traffic lights at the junction.",
+   "exua": "Через **відключення електроенергії** на перехресті вимкнулися світлофори."
+  },
+  {
+   "w": "praise",
+   "p": "n/v",
+   "ua": "похвала; хвалити",
+   "ex": "The manager **praised** Max for his precise work.",
+   "exua": "Керівник **похвалив** Макса за точну роботу."
+  },
+  {
+   "w": "precise",
+   "p": "adj",
+   "ua": "точний, чіткий, ретельний",
+   "ex": "Could you be more **precise** about the time?",
+   "exua": "Можеш сказати **точніше** про час?"
+  },
+  {
+   "w": "put up with",
+   "p": "phr v",
+   "ua": "миритися з, терпіти",
+   "ex": "Users often **put up with** a bad interface for years.",
+   "exua": "Користувачі часто роками **миряться** з поганим інтерфейсом."
+  },
+  {
+   "w": "quality",
+   "p": "n/adj",
+   "ua": "якість; високоякісний",
+   "ex": "I'd rather pay more for better **quality**.",
+   "exua": "Я краще заплачу більше за кращу **якість**."
+  },
+  {
+   "w": "quite",
+   "p": "adv",
+   "ua": "цілком, досить, досить-таки; зовсім",
+   "ex": "The estimate was **quite** reasonable, to be fair.",
+   "exua": "Чесно кажучи, кошторис був **цілком** розумним."
+  },
+  {
+   "w": "reckon",
+   "p": "v",
+   "ua": "вважати, гадати (розм.); підраховувати",
+   "ex": "I **reckon** the insurance costs more than the car itself.",
+   "exua": "Я **вважаю**, що страховка коштує більше, ніж сама машина."
+  },
+  {
+   "w": "recognize",
+   "p": "v",
+   "ua": "розпізнавати, впізнавати; визнавати",
+   "ex": "I didn't **recognize** him at first — his appearance had changed.",
+   "exua": "Я не одразу його **впізнала** — його зовнішність змінилася."
+  },
+  {
+   "w": "regard",
+   "p": "v/n",
+   "ua": "вважати, ставитися; увага, повага; щодо",
+   "ex": "I **regard** word of mouth as the most reliable marketing.",
+   "exua": "Я **вважаю** сарафанне радіо найнадійнішим маркетингом."
+  },
+  {
+   "w": "rehearsed",
+   "p": "adj",
+   "ua": "завчений, відрепетируваний",
+   "ex": "His answers sounded **rehearsed**, as if he had prepared them in advance.",
+   "exua": "Його відповіді звучали **завчено**, ніби він підготував їх заздалегідь."
+  },
+  {
+   "w": "reliability",
+   "p": "n",
+   "ua": "надійність",
+   "ex": "Clients care about **reliability** more than new features.",
+   "exua": "Клієнтів більше турбує **надійність**, ніж нові функції."
+  },
+  {
+   "w": "reliable",
+   "p": "adj",
+   "ua": "надійний, достовірний",
+   "ex": "I need a **reliable** car, not something flashy.",
+   "exua": "Мені потрібна **надійна** машина, а не показна."
+  },
+  {
+   "w": "reluctant",
+   "p": "adj",
+   "ua": "неохочий; який вагається",
+   "ex": "The manager was **reluctant** to change the plan.",
+   "exua": "Керівник **неохоче** погоджувався змінювати план."
+  },
+  {
+   "w": "rely on",
+   "p": "phr v",
+   "ua": "покладатися на",
+   "ex": "You can't **rely on** a single survey.",
+   "exua": "Не можна **покладатися на** одне опитування."
+  },
+  {
+   "w": "remark",
+   "p": "n/v",
+   "ua": "зауваження, репліка; зауважити",
+   "ex": "His **remark** about the spreadsheet changed the whole project.",
+   "exua": "Його **зауваження** про таблицю змінило весь проєкт."
+  },
+  {
+   "w": "replacement bus service",
+   "p": "n phr",
+   "ua": "автобусне сполучення на заміну (поїздам)",
+   "ex": "A **replacement bus service** is running between the two stations.",
+   "exua": "Між двома станціями курсує **автобус на заміну поїзду**."
+  },
+  {
+   "w": "reveal",
+   "p": "v",
+   "ua": "виявляти, розкривати",
+   "ex": "The interviews **revealed** a problem that the survey had missed.",
+   "exua": "Інтерв'ю **виявили** проблему, яку опитування пропустило."
+  },
+  {
+   "w": "ridiculous",
+   "p": "adj",
+   "ua": "смішний, абсурдний, безглуздий",
+   "ex": "The price of this old car is absolutely **ridiculous**.",
+   "exua": "Ціна цієї старої машини просто **абсурдна**."
+  },
+  {
+   "w": "rise (for a moment)",
+   "p": "v phr",
+   "ua": "підвестися, встати (ненадовго) (офіц.) (син. stand up)",
+   "ex": "Please **rise** for a moment of silence.",
+   "exua": "Прошу **підвестися** й ушанувати пам'ять хвилиною мовчання."
+  },
+  {
+   "w": "roadblock",
+   "p": "n",
+   "ua": "дорожній заслін, блокпост",
+   "ex": "Police set up a **roadblock** near the bypass.",
+   "exua": "Поліція встановила **блокпост** біля об'їзної."
+  },
+  {
+   "w": "ruminate",
+   "p": "v",
+   "ua": "довго й зосереджено розмірковувати, «пережовувати» думку",
+   "ex": "Stop **ruminating** on that minor mistake — it's done.",
+   "exua": "Годі **прокручувати** в голові ту дрібну помилку — все вже минуло."
+  },
+  {
+   "w": "scalability",
+   "p": "n",
+   "ua": "масштабованість (здатність до розширення)",
+   "ex": "We need to think about the **scalability** of the system.",
+   "exua": "Нам треба подумати про **масштабованість** системи."
+  },
+  {
+   "w": "scammers",
+   "p": "n",
+   "ua": "шахраї, аферисти",
+   "ex": "**Scammers** often target elderly people with fake calls.",
+   "exua": "**Шахраї** часто атакують літніх людей фальшивими дзвінками."
+  },
+  {
+   "w": "scared",
+   "p": "adj",
+   "ua": "наляканий, переляканий",
+   "ex": "I was **scared** of driving on the motorway at first.",
+   "exua": "Спочатку я **боялася** їздити автомагістраллю."
+  },
+  {
+   "w": "scary",
+   "p": "adj",
+   "ua": "страшний, моторошний, що лякає",
+   "ex": "Driving in heavy rain at night is really **scary**.",
+   "exua": "Їздити в сильний дощ уночі справді **страшно**."
+  },
+  {
+   "w": "scope",
+   "p": "n",
+   "ua": "сфера застосування, обсяг; можливості",
+   "ex": "That question is beyond the **scope** of this research.",
+   "exua": "Це питання виходить за **межі** цього дослідження."
+  },
+  {
+   "w": "sediment",
+   "p": "n",
+   "ua": "осад, відкладення",
+   "ex": "There was a thin layer of **sediment** at the bottom of the glass.",
+   "exua": "На дні склянки був тонкий шар **осаду**."
+  },
+  {
+   "w": "seizure",
+   "p": "n",
+   "ua": "вилучення; напад (судомний); захоплення",
+   "ex": "The police announced the **seizure** of fake documents.",
+   "exua": "Поліція оголосила про **вилучення** фальшивих документів."
+  },
+  {
+   "w": "shed",
+   "p": "n/v",
+   "ua": "сарай, навіс; скидати, губити (вантаж, листя)",
+   "ex": "The suspicious package was found next to a **shed**.",
+   "exua": "Підозрілий пакунок знайшли біля **сараю**."
+  },
+  {
+   "w": "shed its load",
+   "p": "v phr",
+   "ua": "розсипати / скинути вантаж (про транспорт)",
+   "ex": "The lorry **shed its load** on the carriageway during the storm.",
+   "exua": "Під час шторму вантажівка **розсипала вантаж** на проїзній частині."
+  },
+  {
+   "w": "shortage",
+   "p": "n",
+   "ua": "нестача, дефіцит, брак (a shortage of — нестача чогось)",
+   "ex": "There is a **shortage** of staff in many hospitals.",
+   "exua": "У багатьох лікарнях **бракує** персоналу."
+  },
+  {
+   "w": "shy",
+   "p": "adj",
+   "ua": "сором'язливий, боязкий, несміливий",
+   "ex": "Don't be **shy** about asking questions in class.",
+   "exua": "Не **соромся** ставити запитання на занятті."
+  },
+  {
+   "w": "sift (through)",
+   "p": "v phr",
+   "ua": "просіювати; ретельно перебирати, відсіювати (інформацію)",
+   "ex": "I **sifted through** dozens of reviews before buying.",
+   "exua": "Перед купівлею я **перебрала** десятки відгуків."
+  },
+  {
+   "w": "simmer",
+   "p": "v",
+   "ua": "кипіти на повільному вогні; тихо назрівати",
+   "ex": "Anger was **simmering** among annoyed drivers in the tailback.",
+   "exua": "Серед роздратованих водіїв у заторі **назрівав** гнів."
+  },
+  {
+   "w": "sleuthing",
+   "p": "n/v",
+   "ua": "розслідування, «детективна» робота; розслідувати",
+   "ex": "After some online **sleuthing**, I found the car's real history.",
+   "exua": "Після невеликого **розслідування** в інтернеті я знайшла справжню історію машини."
+  },
+  {
+   "w": "slush",
+   "p": "n",
+   "ua": "сніжна каша, напівталий сніг (на дорозі)",
+   "ex": "Cars were crawling through the **slush** on the bypass.",
+   "exua": "Машини повзли через **сніжну кашу** на об'їзній."
+  },
+  {
+   "w": "sources",
+   "p": "n",
+   "ua": "джерела (інформації, ресурсів)",
+   "ex": "Always check your **sources** before you spread the news.",
+   "exua": "Завжди перевіряй **джерела**, перш ніж поширювати новини."
+  },
+  {
+   "w": "sphere",
+   "p": "n",
+   "ua": "сфера, куля; галузь, область діяльності",
+   "ex": "She's an expert in the **sphere** of UX research.",
+   "exua": "Вона експертка у **сфері** UX-досліджень."
+  },
+  {
+   "w": "spread",
+   "p": "v/n",
+   "ua": "поширювати(ся), розповсюджувати; поширення",
+   "ex": "The news **spread** through the office in minutes.",
+   "exua": "Новина **поширилася** офісом за лічені хвилини."
+  },
+  {
+   "w": "stall",
+   "p": "n/v",
+   "ua": "кіоск, ятка, стійло; затягувати; загальмувати",
+   "ex": "My car **stalled** in the middle of the roundabout.",
+   "exua": "Моя машина **заглохла** посеред кільця."
+  },
+  {
+   "w": "stilt",
+   "p": "n",
+   "ua": "ходуля; опора, підпора",
+   "ex": "The old house stands on **stilts** above the water.",
+   "exua": "Старий будинок стоїть на **палях** над водою."
+  },
+  {
+   "w": "strive",
+   "p": "v",
+   "ua": "докладати зусиль, прагнути (strive for/to) (син. endeavour)",
+   "ex": "We always **strive** for equality and quality in our work.",
+   "exua": "У роботі ми завжди **прагнемо** рівності та якості."
+  },
+  {
+   "w": "struggling",
+   "p": "adj/v",
+   "ua": "що бореться, намагається (struggle with — боротися з)",
+   "ex": "I'm still **struggling** with dependent prepositions.",
+   "exua": "Мені досі **важко даються** залежні прийменники."
+  },
+  {
+   "w": "sufficient",
+   "p": "adj",
+   "ua": "достатній, достатньо",
+   "ex": "Two hours a week is **sufficient** for homework.",
+   "exua": "Двох годин на тиждень **достатньо** для домашніх завдань."
+  },
+  {
+   "w": "suggest",
+   "p": "v",
+   "ua": "пропонувати, рекомендувати; натякати",
+   "ex": "The police **suggested** listening to local radio instead.",
+   "exua": "Поліція **запропонувала** натомість слухати місцеве радіо."
+  },
+  {
+   "w": "suggestions",
+   "p": "n",
+   "ua": "пропозиції, рекомендації",
+   "ex": "Thank you for your **suggestions** on the report.",
+   "exua": "Дякую за ваші **пропозиції** щодо звіту."
+  },
+  {
+   "w": "suppression",
+   "p": "n",
+   "ua": "придушення, пригнічення; стримування",
+   "ex": "The **suppression** of emotions can damage your health.",
+   "exua": "**Придушення** емоцій може зашкодити здоров'ю."
+  },
+  {
+   "w": "surrounded",
+   "p": "adj/v",
+   "ua": "оточений; оточувати",
+   "ex": "She was **surrounded** by colleagues who avoided her gaze.",
+   "exua": "Вона була **оточена** колегами, які уникали її погляду."
+  },
+  {
+   "w": "suspicious package",
+   "p": "n phr",
+   "ua": "підозрілий пакунок",
+   "ex": "A **suspicious package** was found at the service station.",
+   "exua": "На станції обслуговування знайшли **підозрілий пакунок**."
+  },
+  {
+   "w": "tailback",
+   "p": "n",
+   "ua": "затор, довга черга автомобілів",
+   "ex": "There's a ten-mile **tailback** on the bypass.",
+   "exua": "На об'їзній **затор** завдовжки десять миль."
+  },
+  {
+   "w": "tenses",
+   "p": "n",
+   "ua": "часи (граматичні — Present, Past, Future тощо)",
+   "ex": "I'm confused about perfect **tenses** in reported speech.",
+   "exua": "Я плутаюся в перфектних **часах** у непрямій мові."
+  },
+  {
+   "w": "terminates here",
+   "p": "v phr",
+   "ua": "(про поїзд, автобус) далі не прямує; кінцева зупинка (terminate — припиняти, завершувати)",
+   "ex": "This train **terminates here** because of a driver shortage.",
+   "exua": "Через нестачу машиністів цей поїзд **далі не прямує**."
+  },
+  {
+   "w": "threaten",
+   "p": "v",
+   "ua": "погрожувати, загрожувати",
+   "ex": "The storm **threatened** to damage the old mansion.",
+   "exua": "Шторм **загрожував** пошкодити старий особняк."
+  },
+  {
+   "w": "tinker (with)",
+   "p": "v phr",
+   "ua": "майструвати, підправляти, «колупатися» (в чомусь)",
+   "ex": "The previous owner had **tinkered** with the engine himself.",
+   "exua": "Попередній власник сам **колупався** в двигуні."
+  },
+  {
+   "w": "traction",
+   "p": "n",
+   "ua": "зчеплення; підтримка, популярність, прогрес",
+   "ex": "The idea is finally gaining **traction** among managers.",
+   "exua": "Ідея нарешті здобуває **підтримку** серед керівників."
+  },
+  {
+   "w": "truthful",
+   "p": "adj",
+   "ua": "правдивий, чесний, щирий",
+   "ex": "Please be **truthful** with me about what happened.",
+   "exua": "Будь ласка, будь **чесною** зі мною щодо того, що сталося."
+  },
+  {
+   "w": "turning point",
+   "p": "n",
+   "ua": "поворотний момент",
+   "ex": "That conversation was a **turning point** in our research.",
+   "exua": "Та розмова стала **поворотним моментом** у нашому дослідженні."
+  },
+  {
+   "w": "unexpected",
+   "p": "adj",
+   "ua": "несподіваний, непередбачений",
+   "ex": "The all-clear was an **unexpected** relief for drivers.",
+   "exua": "Відбій став **несподіваним** полегшенням для водіїв."
+  },
+  {
+   "w": "untangle",
+   "p": "v",
+   "ua": "розплутувати; розбиратися в чомусь заплутаному",
+   "ex": "It took weeks to **untangle** the fraud behind the distorted figures.",
+   "exua": "Знадобилися тижні, щоб **розплутати** шахрайство за спотвореними цифрами."
+  },
+  {
+   "w": "upset",
+   "p": "adj/v",
+   "ua": "засмучений; засмучувати, розстроювати",
+   "ex": "She was **upset** about the cancelled trip.",
+   "exua": "Вона була **засмучена** через скасовану поїздку."
+  },
+  {
+   "w": "weigh (up)",
+   "p": "v phr",
+   "ua": "зважувати (варіанти, за і проти)",
+   "ex": "Have you **weighed up** the advantages and disadvantages of each car?",
+   "exua": "Ти **зважила** переваги й недоліки кожної машини?"
+  },
+  {
+   "w": "workaround",
+   "p": "n",
+   "ua": "обхідне рішення",
+   "ex": "He found a **workaround** for the broken filter.",
+   "exua": "Він знайшов **обхідне рішення** для зламаного фільтра."
+  },
+  {
+   "w": "wrangle",
+   "p": "v/n",
+   "ua": "сперечатися (wrangle with — сперечатися з); приборкувати, упорядковувати; суперечка",
+   "ex": "I'd rather not **wrangle** with mechanics over the price.",
+   "exua": "Я б не хотіла **сперечатися** з механіками через ціну."
+  }
+ ],
+ "tests": [
+  {
+   "t": "Future in the Past",
+   "ua": "Вона сказала, що закінчить завдання до п'ятниці.",
+   "ok": "She said she would finish the assignment by Friday.",
+   "no": [
+    "She said she will finish the assignment by Friday.",
+    "She said she finished the assignment by Friday."
+   ],
+   "tip": "Після said будуще зсувається в минуле: will → would."
+  },
+  {
+   "t": "Непряма мова",
+   "ua": "Я думала, що зустріч ось-ось почнеться.",
+   "ok": "I thought the meeting was about to start.",
+   "no": [
+    "I thought the meeting is about to start.",
+    "I thought the meeting will be about to start."
+   ],
+   "tip": "Після thought теперішній час стає минулим: is → was."
+  },
+  {
+   "t": "Present Perfect",
+   "ua": "Ми вже обміркували твої пропозиції.",
+   "ok": "We have already mulled over your suggestions.",
+   "no": [
+    "We already have mull over your suggestions.",
+    "We had already mulling over your suggestions."
+   ],
+   "tip": "already + have + 3-тя форма: результат є зараз."
+  },
+  {
+   "t": "Past Perfect",
+   "ua": "Коли ми приїхали, поліція вже дала відбій.",
+   "ok": "When we arrived, the police had already given the all-clear.",
+   "no": [
+    "When we arrived, the police have already given the all-clear.",
+    "When we arrived, the police already give the all-clear."
+   ],
+   "tip": "Дія, що сталася раніше за іншу дію в минулому: had + 3-тя форма."
+  },
+  {
+   "t": "Третій умовний",
+   "ua": "Якби я знала про наслідки, я б ніколи не погодилася.",
+   "ok": "Had I known about the consequences, I would never have agreed.",
+   "no": [
+    "If I knew about the consequences, I would never agree.",
+    "Had I know about the consequences, I will never agree."
+   ],
+   "tip": "Інверсія Had I known = If I had known. Друга частина: would have + 3-тя форма."
+  },
+  {
+   "t": "Другий умовний",
+   "ua": "Якби я могла обрати суперсилу, це була б невидимість.",
+   "ok": "If I could choose a superpower, it would be invisibility.",
+   "no": [
+    "If I can choose a superpower, it will be invisibility.",
+    "If I could choose a superpower, it will be invisibility."
+   ],
+   "tip": "Нереальна умова зараз: If + минулий час, would + дієслово."
+  },
+  {
+   "t": "Пасивний стан",
+   "ua": "Аварію спричинила недбалість водія.",
+   "ok": "The accident was caused by the driver's negligence.",
+   "no": [
+    "The accident caused by the driver's negligence.",
+    "The accident was causing by the driver's negligence."
+   ],
+   "tip": "Пасив: was/were + 3-тя форма, виконавець після by."
+  },
+  {
+   "t": "Пасивний стан",
+   "ua": "Зустріч перенесли на п'ятницю.",
+   "ok": "The meeting was postponed until Friday.",
+   "no": [
+    "The meeting postponed until Friday.",
+    "The meeting has postpone until Friday."
+   ],
+   "tip": "«Перенесли» без того, хто переніс — це пасив: was postponed."
+  },
+  {
+   "t": "Present Perfect Continuous",
+   "ua": "Ми вже сорок хвилин повземо цією дорогою.",
+   "ok": "We have been crawling along this road for forty minutes.",
+   "no": [
+    "We are crawling along this road for forty minutes.",
+    "We crawl along this road for forty minutes."
+   ],
+   "tip": "Дія почалася раніше й триває досі + for: have been + -ing."
+  },
+  {
+   "t": "Past Continuous",
+   "ua": "Серед роздратованих водіїв назрівав гнів.",
+   "ok": "Anger was simmering among annoyed drivers.",
+   "no": [
+    "Anger simmering among annoyed drivers.",
+    "Anger were simmering among annoyed drivers."
+   ],
+   "tip": "Процес у минулому, що тривав: was + -ing."
+  },
+  {
+   "t": "Future Perfect",
+   "ua": "До наступного року я вже досягну рівня C1.",
+   "ok": "By next year, I will have reached a C1 level.",
+   "no": [
+    "By next year, I will have reach a C1 level.",
+    "By next year, I have reached a C1 level."
+   ],
+   "tip": "By + момент у майбутньому: will have + 3-тя форма."
+  },
+  {
+   "t": "Непряма мова",
+   "ua": "Він запитав, чи я позичила зарядку.",
+   "ok": "He asked if I had borrowed the charger.",
+   "no": [
+    "He asked did I borrow the charger.",
+    "He asked if I borrow the charger."
+   ],
+   "tip": "У непрямому питанні немає do/did, а час зсувається: borrowed → had borrowed."
+  },
+  {
+   "t": "Модальні в минулому",
+   "ua": "Тобі слід було обміркувати це раніше.",
+   "ok": "You should have mulled it over earlier.",
+   "no": [
+    "You should mulled it over earlier.",
+    "You should had mulled it over earlier."
+   ],
+   "tip": "Жаль або докір про минуле: should have + 3-тя форма."
+  },
+  {
+   "t": "Інверсія",
+   "ua": "Ледве ми виїхали, як почався затор.",
+   "ok": "Hardly had we left when the tailback started.",
+   "no": [
+    "Hardly we had left when the tailback started.",
+    "Hardly did we left when the tailback started."
+   ],
+   "tip": "Hardly на початку речення → інверсія: Hardly had we + 3-тя форма."
+  },
+  {
+   "t": "Even / Hardly",
+   "ua": "Я навіть не можу збагнути, чому перекрили дорогу.",
+   "ok": "I can't even fathom why they closed the road.",
+   "no": [
+    "I even can't fathom why they closed the road.",
+    "I can't fathom even why did they close the road."
+   ],
+   "tip": "even стоїть після can't, перед основним дієсловом."
+  },
+  {
+   "t": "Used to",
+   "ua": "Раніше я боялася їздити автомагістраллю.",
+   "ok": "I used to be scared of driving on the motorway.",
+   "no": [
+    "I use to be scared of driving on the motorway.",
+    "I was used to be scared of driving on the motorway."
+   ],
+   "tip": "Минула звичка або стан, якого вже немає: used to + дієслово."
+  },
+  {
+   "t": "Пасив у Present Perfect",
+   "ua": "Цей звіт уже замовив банк.",
+   "ok": "This report has already been commissioned by the bank.",
+   "no": [
+    "This report has already commissioned by the bank.",
+    "This report already was been commissioned by the bank."
+   ],
+   "tip": "Пасив + Present Perfect: has been + 3-тя форма."
+  },
+  {
+   "t": "Future in the Past",
+   "ua": "Я знала, що він не погодиться змінювати план.",
+   "ok": "I knew he wouldn't agree to change the plan.",
+   "no": [
+    "I knew he won't agree to change the plan.",
+    "I knew he doesn't agree to change the plan."
+   ],
+   "tip": "Після knew: won't → wouldn't."
+  },
+  {
+   "t": "Перший умовний",
+   "ua": "Якщо виникнуть проблеми, не вагайся мені телефонувати.",
+   "ok": "If you encounter any issues, don't hesitate to call me.",
+   "no": [
+    "If you will encounter any issues, don't hesitate to call me.",
+    "If you encountered any issues, don't hesitate calling me."
+   ],
+   "tip": "Реальна умова: після if — теперішній час, не will."
+  },
+  {
+   "t": "Непряма мова",
+   "ua": "Керівниця сказала, що ми мусимо оцінити ризики.",
+   "ok": "The manager said that we had to assess the risks.",
+   "no": [
+    "The manager said that we must to assess the risks.",
+    "The manager said that we have assessed the risks."
+   ],
+   "tip": "must у непрямій мові часто стає had to."
+  },
+  {
+   "t": "Past Perfect",
+   "ua": "Я не одразу його впізнала — його зовнішність змінилася.",
+   "ok": "I didn't recognize him at first — his appearance had changed.",
+   "no": [
+    "I didn't recognize him at first — his appearance has changed.",
+    "I don't recognize him at first — his appearance changed."
+   ],
+   "tip": "Зміна відбулася раніше за момент «не впізнала»: had changed."
+  },
+  {
+   "t": "Present Perfect",
+   "ua": "Ремонт зменшив мої заощадження майже вдвічі.",
+   "ok": "Repairs have depleted my savings by almost half.",
+   "no": [
+    "Repairs have deplete my savings by almost half.",
+    "Repairs depleting my savings by almost half."
+   ],
+   "tip": "Наслідок відчутний зараз: have + 3-тя форма."
+  },
+  {
+   "t": "Wish",
+   "ua": "Шкода, що я залишила зарядку вдома.",
+   "ok": "I wish I hadn't left my charger at home.",
+   "no": [
+    "I wish I didn't leave my charger at home.",
+    "I wish I haven't left my charger at home."
+   ],
+   "tip": "Жаль про минуле: wish + Past Perfect."
+  },
+  {
+   "t": "Пасив із модальним",
+   "ua": "Відгуки малих клієнтів не можна оминати увагою.",
+   "ok": "Feedback from small clients mustn't be overlooked.",
+   "no": [
+    "Feedback from small clients mustn't overlook.",
+    "Feedback from small clients mustn't be overlook."
+   ],
+   "tip": "Модальне + be + 3-тя форма."
+  },
+  {
+   "t": "Going to (минуле)",
+   "ua": "Я збиралася подати скаргу, але передумала.",
+   "ok": "I was going to make a complaint, but I changed my mind.",
+   "no": [
+    "I am going to make a complaint, but I changed my mind.",
+    "I going to make a complaint, but I changed my mind."
+   ],
+   "tip": "Намір у минулому, що не здійснився: was going to."
+  },
+  {
+   "t": "Третій умовний",
+   "ua": "Якби ти не оминула ці відгуки, ми б уникнули проблеми.",
+   "ok": "If you hadn't overlooked the feedback, we would have avoided the problem.",
+   "no": [
+    "If you didn't overlook the feedback, we would avoid the problem.",
+    "If you hadn't overlooked the feedback, we will have avoided the problem."
+   ],
+   "tip": "If + had + 3-тя форма, would have + 3-тя форма."
+  },
+  {
+   "t": "Інверсія",
+   "ua": "Ніколи раніше я не бачила такого довгого затору.",
+   "ok": "Never before have I seen such a long tailback.",
+   "no": [
+    "Never before I have seen such a long tailback.",
+    "Never before I saw such a long tailback."
+   ],
+   "tip": "Never before на початку → інверсія: have I seen."
+  },
+  {
+   "t": "Past Simple vs Present Perfect",
+   "ua": "Торік мій дядько вийшов на пенсію.",
+   "ok": "My uncle retired last year.",
+   "no": [
+    "My uncle has retired last year.",
+    "My uncle had retired last year."
+   ],
+   "tip": "З last year — завжди Past Simple."
+  },
+  {
+   "t": "Future Continuous",
+   "ua": "Завтра о цій порі я буду шити костюм для доньки.",
+   "ok": "This time tomorrow, I will be sewing a costume for my daughter.",
+   "no": [
+    "This time tomorrow, I sew a costume for my daughter.",
+    "This time tomorrow, I will sewing a costume for my daughter."
+   ],
+   "tip": "Процес у конкретний момент майбутнього: will be + -ing."
+  },
+  {
+   "t": "Непряма мова",
+   "ua": "Вона сказала, що їй набридли щоранкові затори.",
+   "ok": "She said she was fed up with the morning hold-ups.",
+   "no": [
+    "She said she is fed up of the morning hold-ups.",
+    "She said she will be fed up with the morning hold-ups."
+   ],
+   "tip": "is → was; і пам'ятай: fed up with."
+  }
+ ]
+}

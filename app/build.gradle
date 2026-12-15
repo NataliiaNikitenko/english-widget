@@ -1,0 +1,55 @@
+plugins {
+    id 'com.android.application'
+}
+
+def runNumber = Integer.parseInt(System.getenv('GITHUB_RUN_NUMBER') ?: '1')
+
+android {
+    namespace 'ua.nikitenko.english'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'ua.nikitenko.english'
+        minSdk 26
+        targetSdk 34
+        versionCode runNumber
+        versionName "1.0.${runNumber}"
+    }
+
+    // Personal app: the signing key lives in the repo so every build can update the installed app.
+    signingConfigs {
+        release {
+            storeFile file('release.keystore')
+            storePassword 'english16'
+            keyAlias 'english'
+            keyPassword 'english16'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+}
+
+// The words and tense tests live in data/data.json at the top of the repository.
+// They are packed into the app, and the widget also downloads the newest copy from GitHub once a day.
+android {
+    sourceSets {
+        main {
+            assets.srcDir '../data'
+        }
+    }
+}
