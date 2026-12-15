@@ -28,9 +28,12 @@ public class Data {
 
     public static class Word { String w, p, ua, ex, exua; }
     public static class Test { String t, ua, ok, tip; List<String> no = new ArrayList<>(); }
+    public static class Listen { String t, lvl, url; }
 
     public final List<Word> words = new ArrayList<>();
     public final List<Test> tests = new ArrayList<>();
+    public final List<Listen> listening = new ArrayList<>();
+    public String listeningSource = "";
     public String version = "";
     public String trainer = DEFAULT_TRAINER;
 
@@ -105,6 +108,14 @@ public class Data {
                 JSONArray no = j.optJSONArray("no");
                 if (no != null) for (int k = 0; k < no.length(); k++) t.no.add(no.getString(k));
                 if (!t.ok.isEmpty() && !t.no.isEmpty()) d.tests.add(t);
+            }
+            d.listeningSource = o.optString("listeningSource", "");
+            JSONArray ls = o.optJSONArray("listening");
+            if (ls != null) for (int i = 0; i < ls.length(); i++) {
+                JSONObject j = ls.getJSONObject(i);
+                Listen l = new Listen();
+                l.t = j.optString("t"); l.lvl = j.optString("lvl"); l.url = j.optString("url");
+                if (!l.t.isEmpty() && l.url.startsWith("https://")) d.listening.add(l);
             }
             return d;
         } catch (Throwable e) {

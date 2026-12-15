@@ -22,7 +22,7 @@ public class EnglishWidget extends AppWidgetProvider {
     static final String ACTION_TAP = "ua.nikitenko.english.TAP";
     static final String ACTION_TICK = "ua.nikitenko.english.TICK";
     static final String EXTRA_ZONE = "zone";
-    static final int TOP = 0, Z1 = 1, Z2 = 2, Z3 = 3;
+    static final int TOP = 0, Z1 = 1, Z2 = 2, Z3 = 3, Z4 = 4;
 
     @Override
     public void onReceive(Context ctx, Intent intent) {
@@ -83,19 +83,24 @@ public class EnglishWidget extends AppWidgetProvider {
             if (s.answer < 0) {
                 if (zone == Z1) { s.answer = 0; s.testDone = true; }
                 else if (zone == Z2) { s.answer = 1; s.testDone = true; }
-                else if (zone == Z3) { s.test = false; }
+                else if (zone == Z4) { s.test = false; }
             } else {
                 if (zone == Z1) { s.testShift++; s.answer = -1; }
-                else if (zone == Z3) { s.test = false; s.answer = -1; s.testShift++; }
+                else if (zone == Z2) { s.test = false; s.answer = -1; s.testShift++; }
             }
         }
         s.save(ctx);
     }
 
-    /** Which button the trainer link is on now: in the word view the third one, after a test the second one. */
+    /**
+     * The bottom row, by state:
+     * words: Переклад | Тест | Слухати | Тренажер;  translation shown: Знаю | Ще ні | Слухати | Тренажер;
+     * test: A | B | Слухати | Слова;  test answered: Ще тест | Слова | Слухати | Тренажер.
+     * "Слухати" opens the listening part of the app, "Тренажер" opens the trainer.
+     */
     static int trainerZone(State s) {
-        if (!s.test) return Z3;
-        return s.answer >= 0 ? Z2 : -1;
+        if (s.test && s.answer < 0) return -1;
+        return Z4;
     }
 
     private void work(Context ctx) {
@@ -138,9 +143,10 @@ public class EnglishWidget extends AppWidgetProvider {
         rv.setContentDescription(R.id.img, Renderer.describe(ctx));
         rv.setOnClickPendingIntent(R.id.zoneTop, tapIntent(ctx, TOP));
         int tz = trainerZone(s);
-        int[] views = {R.id.zone1, R.id.zone2, R.id.zone3};
-        for (int z = Z1; z <= Z3; z++) {
-            rv.setOnClickPendingIntent(views[z - 1], z == tz ? trainerIntent(ctx) : tapIntent(ctx, z));
+        int[] views = {R.id.zone1, R.id.zone2, R.id.zone3, R.id.zone4};
+        for (int z = Z1; z <= Z4; z++) {
+            PendingIntent pi = z == Z3 ? listenIntent(ctx) : z == tz ? trainerIntent(ctx) : tapIntent(ctx, z);
+            rv.setOnClickPendingIntent(views[z - 1], pi);
         }
         mgr.updateAppWidget(id, rv);
     }
@@ -154,6 +160,12 @@ public class EnglishWidget extends AppWidgetProvider {
     static PendingIntent trainerIntent(Context ctx) {
         Intent i = new Intent(Intent.ACTION_VIEW, Uri.parse(Data.get(ctx).trainer)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
         return PendingIntent.getActivity(ctx, 20, i,
+                PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+    }
+
+    static PendingIntent listenIntent(Context ctx) {
+        Intent i = new Intent(ctx, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        return PendingIntent.getActivity(ctx, 21, i,
                 PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
     }
 

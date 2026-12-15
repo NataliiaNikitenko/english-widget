@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- The picture is drawn by Renderer. Invisible tap zones lie over it:
-     the upper part, and 3 buttons in the bottom row (the same places that Renderer draws them). -->
+     the upper part, and 4 buttons in the bottom row (the same places that Renderer draws them). -->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
@@ -34,6 +34,7 @@
             <FrameLayout android:id="@+id/zone1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
             <FrameLayout android:id="@+id/zone2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
             <FrameLayout android:id="@+id/zone3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            <FrameLayout android:id="@+id/zone4" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
         </LinearLayout>
     </LinearLayout>
 </FrameLayout>

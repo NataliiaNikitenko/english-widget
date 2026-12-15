@@ -16,7 +16,7 @@ import android.text.style.StyleSpan;
 
 /**
  * Draws the widget picture in the look of the power-outage widget:
- * title and status pill, the streak, a bar of the 5 words of the day, the card, 3 buttons at the foot.
+ * title and status pill, the streak, a bar of the 5 words of the day, the card, 4 buttons at the foot.
  */
 public class Renderer {
 
@@ -141,14 +141,14 @@ public class Renderer {
             }
         }
 
-        // --- 3 buttons, in the places of the tap zones ---
+        // --- 4 buttons, in the places of the tap zones ---
         String[] labels;
         int filled;
-        if (!s.test) { labels = s.open ? new String[]{"Знаю ✓", "Ще ні", "Тренажер"} : new String[]{"Переклад", "Тест", "Тренажер"}; filled = 0; }
-        else if (s.answer < 0) { labels = new String[]{"A", "B", "Слова"}; filled = -1; }
-        else { labels = new String[]{"Ще тест", "Тренажер", "Слова"}; filled = 0; }
-        float bg = 8 * d, bw = (wide - 2 * bg) / 3f;
-        for (int i = 0; i < 3; i++) {
+        if (!s.test) { labels = s.open ? new String[]{"Знаю ✓", "Ще ні", "Слухати", "Тренажер"} : new String[]{"Переклад", "Тест", "Слухати", "Тренажер"}; filled = 0; }
+        else if (s.answer < 0) { labels = new String[]{"A", "B", "Слухати", "Слова"}; filled = -1; }
+        else { labels = new String[]{"Ще тест", "Слова", "Слухати", "Тренажер"}; filled = 0; }
+        float bg = 6 * d, bw = (wide - 3 * bg) / 4f;
+        for (int i = 0; i < 4; i++) {
             RectF r = new RectF(x0 + i * (bw + bg), btnTop, x0 + i * (bw + bg) + bw, btnTop + btnH);
             boolean fill = i == filled || (filled == -1 && i < 2);
             if (fill) {
@@ -165,7 +165,7 @@ public class Renderer {
             TextPaint bt = paint(14 * d, i == filled ? BG : TEXT, true);
             String label = labels[i];
             float tw = bt.measureText(label);
-            if (tw > bw - 12 * d) { bt.setTextSize(bt.getTextSize() * (bw - 12 * d) / tw); tw = bt.measureText(label); }
+            if (tw > bw - 10 * d) { bt.setTextSize(bt.getTextSize() * (bw - 10 * d) / tw); tw = bt.measureText(label); }
             c.drawText(label, r.centerX() - tw / 2, r.centerY() + bt.getTextSize() * 0.35f, bt);
         }
         return bmp;
@@ -185,9 +185,9 @@ public class Renderer {
             Data.Word w = s.word(data, s.cur);
             if (w != null) sb.append("Слово ").append(s.cur + 1).append(" з 5: ").append(w.w).append(". ");
             if (w != null && s.open) sb.append("Переклад: ").append(w.ua).append(". ");
-            sb.append("Кнопки: ").append(s.open ? "Знаю, Ще ні" : "Переклад, Тест").append(", Тренажер.");
+            sb.append("Кнопки: ").append(s.open ? "Знаю, Ще ні" : "Переклад, Тест").append(", Слухати, Тренажер.");
         } else {
-            sb.append("Тест на часи. Кнопки внизу: ").append(s.answer < 0 ? "A, B, Слова." : "Ще тест, Тренажер, Слова.");
+            sb.append("Тест на часи. Кнопки внизу: ").append(s.answer < 0 ? "A, B, Слухати, Слова." : "Ще тест, Слова, Слухати, Тренажер.");
         }
         return sb.toString();
     }

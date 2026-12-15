@@ -18,6 +18,7 @@ import android.widget.TextView;
 public class MainActivity extends Activity {
 
     private ImageView preview;
+    private LinearLayout listenBox;
     private TextView status;
 
     @Override
@@ -31,6 +32,11 @@ public class MainActivity extends Activity {
         col.setPadding(pad, pad * 2, pad, pad);
 
         col.addView(text("English щодня", 22, true));
+
+        listenBox = new LinearLayout(this);
+        listenBox.setOrientation(LinearLayout.VERTICAL);
+        col.addView(listenBox, lp(d, 12));
+        renderListening();
 
         preview = new ImageView(this);
         preview.setAdjustViewBounds(true);
@@ -60,6 +66,7 @@ public class MainActivity extends Activity {
                 "• Слова «Ще ні» повертаються в наступні дні (до 2 на день), доки ви не натиснете «Знаю». Їхній список — нижче на цьому екрані.\n" +
                 "• Коли ви переглянули всі 5 слів, день зараховано: статус стає зеленим, і серія днів зростає.\n" +
                 "• «Тест» — речення українською і 2 варіанти перекладу. Після відповіді віджет покаже, який правильний, і коротко пояснить.\n" +
+                "• «Слухати» відкриває цей екран: 3 історії для слухання на вибір. «Прибрати» — і на її місце стає наступна.\n" +
                 "• «Тренажер» відкриває повний тренажер: текст дня, прийменники, слухання й говоріння.\n\n" +
                 "Нові слова з вашого словника приходять самі: віджет двічі на день перевіряє оновлення.",
                 15, false), lp(d, 20));
@@ -81,6 +88,7 @@ public class MainActivity extends Activity {
             EnglishWidget.redrawAll(getApplicationContext());
             runOnUiThread(() -> {
                 showPreview();
+                renderListening();
                 Data data = Data.get(this);
                 status.setText((ok ? "Слова оновлено. " : "Не вдалося перевірити оновлення, працюю з тими словами, що є. ")
                         + "У словнику: " + data.words.size() + " слів, тестів на часи: " + data.tests.size()
@@ -88,6 +96,78 @@ public class MainActivity extends Activity {
                         + hardList());
             });
         }).start();
+    }
+
+    // ---- Listening: 3 stories at a time; "Прибрати" puts the next one from the list in its place ----
+
+    private android.content.SharedPreferences lprefs() { return getSharedPreferences("listen", MODE_PRIVATE); }
+
+    private void renderListening() {
+        float d = getResources().getDisplayMetrics().density;
+        listenBox.removeAllViews();
+        Data data = Data.get(this);
+        android.content.SharedPreferences lp = lprefs();
+        java.util.Set<String> gone = new java.util.HashSet<>(lp.getStringSet("gone", new java.util.HashSet<>()));
+        String filter = lp.getString("filter", "");
+
+        listenBox.addView(text("Слухання" + (data.listeningSource.isEmpty() ? "" : " · " + data.listeningSource), 18, true));
+
+        LinearLayout chips = new LinearLayout(this);
+        chips.setOrientation(LinearLayout.HORIZONTAL);
+        String[][] opts = {{"", "Усі"}, {"B1–B2", "B1–B2"}, {"B2–C1", "B2–C1"}};
+        for (String[] o : opts) {
+            Button b = new Button(this);
+            b.setText((o[0].equals(filter) ? "✓ " : "") + o[1]);
+            b.setAllCaps(false);
+            b.setOnClickListener(v -> { lprefs().edit().putString("filter", o[0]).apply(); renderListening(); });
+            chips.addView(b, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+        }
+        listenBox.addView(chips, lp(d, 4));
+
+        int shown = 0, left = 0;
+        for (Data.Listen l : data.listening) {
+            if (gone.contains(l.t) || (!filter.isEmpty() && !filter.equals(l.lvl))) continue;
+            left++;
+            if (shown >= 3) continue;
+            shown++;
+            LinearLayout card = new LinearLayout(this);
+            card.setOrientation(LinearLayout.VERTICAL);
+            int p = Math.round(12 * d);
+            card.setPadding(p, p, p, p);
+            card.setBackgroundColor(Color.parseColor("#F1F3F7"));
+            card.addView(text(l.t, 16, true));
+            card.addView(text("Рівень " + l.lvl, 14, false));
+            LinearLayout row = new LinearLayout(this);
+            row.setOrientation(LinearLayout.HORIZONTAL);
+            Button play = new Button(this);
+            play.setText("Слухати");
+            play.setAllCaps(false);
+            play.setOnClickListener(v -> startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(l.url))));
+            Button done = new Button(this);
+            done.setText("Прибрати");
+            done.setAllCaps(false);
+            done.setOnClickListener(v -> {
+                java.util.Set<String> g = new java.util.HashSet<>(lprefs().getStringSet("gone", new java.util.HashSet<>()));
+                g.add(l.t);
+                lprefs().edit().putStringSet("gone", g).apply();
+                renderListening();
+            });
+            row.addView(play, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+            row.addView(done, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+            card.addView(row, lp(d, 6));
+            listenBox.addView(card, lp(d, 8));
+        }
+        String foot = shown == 0
+                ? "Історії цього рівня закінчилися. Попросіть Claude «онови слухання» — і нові з'являться самі."
+                : "Ще в черзі: " + (left - shown) + ". Прибрано: " + gone.size() + ".";
+        listenBox.addView(text(foot, 13, false), lp(d, 6));
+        if (!gone.isEmpty()) {
+            Button reset = new Button(this);
+            reset.setText("Повернути прибрані");
+            reset.setAllCaps(false);
+            reset.setOnClickListener(v -> { lprefs().edit().remove("gone").apply(); renderListening(); });
+            listenBox.addView(reset, lp(d, 4));
+        }
     }
 
     /** Words marked "Ще ні", for Quizlet. */
