@@ -32,6 +32,7 @@ public class Renderer {
     static final int OK = Color.parseColor("#7CD992");
     static final int BAD = Color.parseColor("#FF8A80");
     static final int LINE = Color.parseColor("#6A7080");
+    static final int NOT_YET = Color.parseColor("#E0703C");
 
     public static Bitmap render(Context ctx, int w, int h, float d) {
         Data data = Data.get(ctx);
@@ -69,6 +70,7 @@ public class Renderer {
         int st = s.streak();
         String streak = st > 0 ? "Серія: " + st + " " + days(st) + " поспіль" : "Серія: почни сьогодні";
         if (s.testDone) streak += " · тест ✓";
+        if (!s.hard.isEmpty()) streak += " · повторити: " + s.hard.size();
         drawFit(c, streak, x0, y + 14 * d, x1 - x0, paint(14 * d, TEXT, false));
         y += 22 * d;
 
@@ -76,7 +78,8 @@ public class Renderer {
         float barH = 20 * d, gap = 3 * d, segW = (x1 - x0 - 4 * gap) / 5f;
         for (int i = 0; i < 5; i++) {
             float sx = x0 + i * (segW + gap);
-            p.setColor(s.seen.contains(i) ? YELLOW : GREY);
+            Boolean mk = s.marks.get(i);
+            p.setColor(mk != null && !mk ? NOT_YET : s.seen.contains(i) ? YELLOW : GREY);
             c.drawRoundRect(new RectF(sx, y, sx + segW, y + barH), 6 * d, 6 * d, p);
         }
         if (!s.test) {
@@ -107,14 +110,16 @@ public class Renderer {
         float bottom = btnTop - 8 * d;
         float wide = x1 - x0;
         if (!s.test) {
-            Data.Word word = data.words.get(s.wordIndex(s.cur, data.words.size()));
+            Data.Word word = s.word(data, s.cur);
+            if (word == null) word = data.words.get(0);
+            if (s.hard.contains(word.w)) y = block(c, "Повторення", paint(12 * d, NOT_YET, true), wide, x0, y, bottom, 1, 0);
             y = block(c, word.w, paint(26 * d, TEXT, true), wide, x0, y, bottom, 2, 0);
             if (s.open) {
                 y = block(c, word.ua, paint(16 * d, YELLOW, false), wide, x0, y + 2 * d, bottom, 2, 0);
                 y = block(c, word.ex, paint(13 * d, TEXT, false), wide, x0, y + 6 * d, bottom, 3, 0);
                 block(c, word.exua, paint(13 * d, TEXT2, false), wide, x0, y + 2 * d, bottom, 3, 0);
             } else {
-                block(c, "Згадай переклад і натисни «Переклад»", paint(14 * d, TEXT2, false), wide, x0, y + 2 * d, bottom, 2, 0);
+                block(c, "Згадай переклад, потім натисни «Переклад»", paint(14 * d, TEXT2, false), wide, x0, y + 2 * d, bottom, 2, 0);
             }
         } else {
             Data.Test t = data.tests.get(s.testIndex(data.tests.size()));
@@ -139,7 +144,7 @@ public class Renderer {
         // --- 3 buttons, in the places of the tap zones ---
         String[] labels;
         int filled;
-        if (!s.test) { labels = new String[]{s.open ? "Далі →" : "Переклад", "Тест", "Тренажер"}; filled = 0; }
+        if (!s.test) { labels = s.open ? new String[]{"Знаю ✓", "Ще ні", "Тренажер"} : new String[]{"Переклад", "Тест", "Тренажер"}; filled = 0; }
         else if (s.answer < 0) { labels = new String[]{"A", "B", "Слова"}; filled = -1; }
         else { labels = new String[]{"Ще тест", "Тренажер", "Слова"}; filled = 0; }
         float bg = 8 * d, bw = (wide - 2 * bg) / 3f;
@@ -177,10 +182,10 @@ public class Renderer {
         int st = s.streak();
         if (st > 0) sb.append("Серія ").append(st).append(" ").append(days(st)).append(". ");
         if (!s.test) {
-            Data.Word w = data.words.get(s.wordIndex(s.cur, data.words.size()));
-            sb.append("Слово ").append(s.cur + 1).append(" з 5: ").append(w.w).append(". ");
-            if (s.open) sb.append("Переклад: ").append(w.ua).append(". ");
-            sb.append("Кнопки: ").append(s.open ? "Далі" : "Переклад").append(", Тест, Тренажер.");
+            Data.Word w = s.word(data, s.cur);
+            if (w != null) sb.append("Слово ").append(s.cur + 1).append(" з 5: ").append(w.w).append(". ");
+            if (w != null && s.open) sb.append("Переклад: ").append(w.ua).append(". ");
+            sb.append("Кнопки: ").append(s.open ? "Знаю, Ще ні" : "Переклад, Тест").append(", Тренажер.");
         } else {
             sb.append("Тест на часи. Кнопки внизу: ").append(s.answer < 0 ? "A, B, Слова." : "Ще тест, Тренажер, Слова.");
         }

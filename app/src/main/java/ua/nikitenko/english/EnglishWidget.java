@@ -61,17 +61,23 @@ public class EnglishWidget extends AppWidgetProvider {
         State s = State.load(ctx);
         Data d = Data.get(ctx);
         if (!s.test) {
-            if (zone == TOP || zone == Z1) {
-                if (!s.open) {
+            if (!s.open) {
+                if (zone == TOP || zone == Z1) {
                     s.open = true;
                     s.seen.add(s.cur);
                     if (s.doneToday()) s.doneDays.add(String.valueOf(s.day));
-                } else {
+                } else if (zone == Z2 && !d.tests.isEmpty()) {
+                    s.test = true;
+                }
+            } else {
+                // translation shown: "Знаю" or "Ще ні" marks the word, a tap on the card goes on with no mark
+                String w = s.cur < s.words.size() ? s.words.get(s.cur) : null;
+                if (zone == Z1 && w != null) { s.marks.put(s.cur, true); s.hard.remove(w); }
+                if (zone == Z2 && w != null) { s.marks.put(s.cur, false); s.hard.remove(w); s.hard.add(w); }
+                if (zone == TOP || zone == Z1 || zone == Z2) {
                     s.cur = (s.cur + 1) % 5;
                     s.open = false;
                 }
-            } else if (zone == Z2 && !d.tests.isEmpty()) {
-                s.test = true;
             }
         } else {
             if (s.answer < 0) {

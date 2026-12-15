@@ -56,7 +56,8 @@ public class MainActivity extends Activity {
                 "3. Знайдіть «English щодня» і перетягніть віджет на екран.\n" +
                 "4. Розмір можна змінити, затиснувши віджет.\n\n" +
                 "Як працює віджет:\n" +
-                "• Щодня 5 нових слів. Торкніться слова або кнопки «Переклад», щоб побачити переклад і приклад, потім «Далі».\n" +
+                "• Щодня 5 слів. Згадайте переклад, натисніть «Переклад», а потім чесно відмітьте: «Знаю ✓» або «Ще ні».\n" +
+                "• Слова «Ще ні» повертаються в наступні дні (до 2 на день), доки ви не натиснете «Знаю». Їхній список — нижче на цьому екрані.\n" +
                 "• Коли ви переглянули всі 5 слів, день зараховано: статус стає зеленим, і серія днів зростає.\n" +
                 "• «Тест» — речення українською і 2 варіанти перекладу. Після відповіді віджет покаже, який правильний, і коротко пояснить.\n" +
                 "• «Тренажер» відкриває повний тренажер: текст дня, прийменники, слухання й говоріння.\n\n" +
@@ -83,9 +84,24 @@ public class MainActivity extends Activity {
                 Data data = Data.get(this);
                 status.setText((ok ? "Слова оновлено. " : "Не вдалося перевірити оновлення, працюю з тими словами, що є. ")
                         + "У словнику: " + data.words.size() + " слів, тестів на часи: " + data.tests.size()
-                        + (data.version.isEmpty() ? "" : " (версія " + data.version + ")."));
+                        + (data.version.isEmpty() ? "" : " (версія " + data.version + ").")
+                        + hardList());
             });
         }).start();
+    }
+
+    /** Words marked "Ще ні", for Quizlet. */
+    private String hardList() {
+        State s = State.load(this);
+        Data data = Data.get(this);
+        if (s.hard.isEmpty()) return "\n\nСлів для повторення немає.";
+        StringBuilder sb = new StringBuilder("\n\nСлова для повторення (" + s.hard.size() + "):");
+        for (String h : s.hard) {
+            String ua = "";
+            for (Data.Word w : data.words) if (w.w.equals(h)) { ua = w.ua; break; }
+            sb.append("\n• ").append(h).append(ua.isEmpty() ? "" : " — " + ua);
+        }
+        return sb.toString();
     }
 
     private void showPreview() {
