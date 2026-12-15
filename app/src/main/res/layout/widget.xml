@@ -17,7 +17,7 @@
         android:layout_height="match_parent"
         android:orientation="vertical">
 
-        <View
+        <FrameLayout
             android:id="@+id/zoneTop"
             android:layout_width="match_parent"
             android:layout_height="0dp"
@@ -31,9 +31,9 @@
             android:paddingEnd="8dp"
             android:paddingBottom="4dp">
 
-            <View android:id="@+id/zone1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
-            <View android:id="@+id/zone2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
-            <View android:id="@+id/zone3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            <FrameLayout android:id="@+id/zone1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            <FrameLayout android:id="@+id/zone2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            <FrameLayout android:id="@+id/zone3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
         </LinearLayout>
     </LinearLayout>
 </FrameLayout>
