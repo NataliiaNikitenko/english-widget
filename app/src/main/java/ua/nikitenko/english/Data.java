@@ -29,10 +29,12 @@ public class Data {
     public static class Word { String w, p, ua, ex, exua; }
     public static class Test { String t, ua, ok, tip; List<String> no = new ArrayList<>(); }
     public static class Listen { String t, lvl, url; }
+    public static class Text { String id, date, title, genre, grammar; int week; List<String> en = new ArrayList<>(), ua = new ArrayList<>(); }
 
     public final List<Word> words = new ArrayList<>();
     public final List<Test> tests = new ArrayList<>();
     public final List<Listen> listening = new ArrayList<>();
+    public final List<Text> texts = new ArrayList<>();   // newest first
     public String listeningSource = "";
     public String version = "";
     public String trainer = DEFAULT_TRAINER;
@@ -83,6 +85,33 @@ public class Data {
         }
     }
 
+    // ---- weekly texts: which were read ----
+    static SharedPreferences textPrefs(Context ctx) { return ctx.getSharedPreferences("texts", Context.MODE_PRIVATE); }
+
+    public static boolean isRead(Context ctx, String id) {
+        return textPrefs(ctx).getStringSet("read", new java.util.HashSet<>()).contains(id);
+    }
+
+    public static void markRead(Context ctx, String id) {
+        java.util.Set<String> s = new java.util.HashSet<>(textPrefs(ctx).getStringSet("read", new java.util.HashSet<>()));
+        s.add(id);
+        textPrefs(ctx).edit().putStringSet("read", s).apply();
+    }
+
+    /** The newest text, if it came in the last 8 days and is not read yet. */
+    public static Text newText(Context ctx) {
+        Data d = get(ctx);
+        if (d.texts.isEmpty()) return null;
+        Text t = d.texts.get(0);
+        if (t.date == null || t.date.length() < 10 || isRead(ctx, t.id)) return null;
+        try {
+            long age = java.time.LocalDate.now().toEpochDay() - java.time.LocalDate.parse(t.date.substring(0, 10)).toEpochDay();
+            return age >= 0 && age <= 8 ? t : null;
+        } catch (Exception e) {
+            return null;
+        }
+    }
+
     public static String lastError(Context ctx) { return prefs(ctx).getString("error", ""); }
 
     static Data parse(String s) {
@@ -108,6 +137,17 @@ public class Data {
                 JSONArray no = j.optJSONArray("no");
                 if (no != null) for (int k = 0; k < no.length(); k++) t.no.add(no.getString(k));
                 if (!t.ok.isEmpty() && !t.no.isEmpty()) d.tests.add(t);
+            }
+            JSONArray tx = o.optJSONArray("texts");
+            if (tx != null) for (int i = 0; i < tx.length(); i++) {
+                JSONObject j = tx.getJSONObject(i);
+                Text t = new Text();
+                t.id = j.optString("id"); t.date = j.optString("date"); t.title = j.optString("title");
+                t.genre = j.optString("genre"); t.grammar = j.optString("grammar"); t.week = j.optInt("week", 0);
+                JSONArray en = j.optJSONArray("en"), ua = j.optJSONArray("ua");
+                if (en != null) for (int k = 0; k < en.length(); k++) t.en.add(en.getString(k));
+                if (ua != null) for (int k = 0; k < ua.length(); k++) t.ua.add(ua.getString(k));
+                if (!t.id.isEmpty() && !t.en.isEmpty()) d.texts.add(t);
             }
             d.listeningSource = o.optString("listeningSource", "");
             JSONArray ls = o.optJSONArray("listening");

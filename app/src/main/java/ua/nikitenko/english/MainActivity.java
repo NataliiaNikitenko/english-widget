@@ -19,6 +19,10 @@ public class MainActivity extends Activity {
 
     private ImageView preview;
     private LinearLayout listenBox;
+    private LinearLayout textBox;
+    private int textIdx = 0;
+    private android.speech.tts.TextToSpeech tts;
+    private boolean ttsReady;
     private TextView status;
 
     @Override
@@ -32,6 +36,18 @@ public class MainActivity extends Activity {
         col.setPadding(pad, pad * 2, pad, pad);
 
         col.addView(text("English щодня", 22, true));
+
+        textBox = new LinearLayout(this);
+        textBox.setOrientation(LinearLayout.VERTICAL);
+        col.addView(textBox, lp(d, 12));
+        tts = new android.speech.tts.TextToSpeech(this, status -> {
+            if (status == android.speech.tts.TextToSpeech.SUCCESS) {
+                tts.setLanguage(java.util.Locale.UK);
+                tts.setSpeechRate(0.9f);
+                ttsReady = true;
+            }
+        });
+        renderText();
 
         listenBox = new LinearLayout(this);
         listenBox.setOrientation(LinearLayout.VERTICAL);
@@ -66,6 +82,7 @@ public class MainActivity extends Activity {
                 "• Слова «Ще ні» повертаються в наступні дні (до 2 на день), доки ви не натиснете «Знаю». Їхній список — нижче на цьому екрані.\n" +
                 "• Коли ви переглянули всі 5 слів, день зараховано: статус стає зеленим, і серія днів зростає.\n" +
                 "• «Тест» — речення українською і 4 варіанти перекладу: кнопки A, B, C, D. Після відповіді віджет покаже, який правильний, і коротко пояснить.\n" +
+                "• Щонеділі в цьому застосунку з'являється новий «Текст тижня» з ваших слів, а на віджеті — позначка 📖. Торкніться абзацу, щоб побачити переклад; «Прослухати» читає текст вголос (працює і без інтернету, якщо в телефоні є англійський голос).\n" +
                 "• «Слухати» відкриває цей екран: 3 історії для слухання на вибір. «Прибрати» — і на її місце стає наступна.\n" +
                 "• «Тренажер» відкриває повний тренажер: текст дня, прийменники, слухання й говоріння.\n\n" +
                 "Нові слова з вашого словника приходять самі: віджет двічі на день перевіряє оновлення.",
@@ -88,6 +105,7 @@ public class MainActivity extends Activity {
             EnglishWidget.redrawAll(getApplicationContext());
             runOnUiThread(() -> {
                 showPreview();
+                renderText();
                 renderListening();
                 Data data = Data.get(this);
                 status.setText((ok ? "Слова оновлено. " : "Не вдалося перевірити оновлення, працюю з тими словами, що є. ")
@@ -96,6 +114,107 @@ public class MainActivity extends Activity {
                         + hardList());
             });
         }).start();
+    }
+
+    @Override
+    protected void onDestroy() {
+        if (tts != null) tts.shutdown();
+        super.onDestroy();
+    }
+
+    // ---- Weekly text: paragraphs with translation on tap, read aloud, archive ----
+
+    private CharSequence bold(String raw) {
+        android.text.SpannableStringBuilder sb = new android.text.SpannableStringBuilder();
+        String[] parts = raw.replace("__", "").split("\\*\\*", -1);
+        for (int i = 0; i < parts.length; i++) {
+            int start = sb.length();
+            sb.append(parts[i]);
+            if (i % 2 == 1) sb.setSpan(new android.text.style.StyleSpan(android.graphics.Typeface.BOLD), start, sb.length(), 0);
+        }
+        return sb;
+    }
+
+    private void renderText() {
+        float d = getResources().getDisplayMetrics().density;
+        textBox.removeAllViews();
+        Data data = Data.get(this);
+        if (data.texts.isEmpty()) return;
+        if (textIdx >= data.texts.size()) textIdx = 0;
+        Data.Text t = data.texts.get(textIdx);
+        boolean read = Data.isRead(this, t.id);
+
+        textBox.addView(text(textIdx == 0 ? "Текст тижня" : "Архів текстів", 18, true));
+        TextView title = text(t.title + (t.genre.isEmpty() ? "" : " · " + t.genre), 17, true);
+        title.setTextColor(Color.parseColor("#1F3F99"));
+        textBox.addView(title, lp(d, 4));
+        String meta = (t.week > 0 ? "Тиждень " + t.week + " · " : "") + (t.date.isEmpty() ? "" : t.date + " · ")
+                + (read ? "прочитано ✓" : "ще не прочитано");
+        textBox.addView(text(meta, 13, false));
+        if (!t.grammar.isEmpty()) textBox.addView(text("Граматика: " + t.grammar, 13, false));
+        textBox.addView(text("Торкніться абзацу, щоб побачити переклад.", 13, false), lp(d, 6));
+
+        for (int i = 0; i < t.en.size(); i++) {
+            LinearLayout para = new LinearLayout(this);
+            para.setOrientation(LinearLayout.VERTICAL);
+            int pd = Math.round(10 * d);
+            para.setPadding(pd, pd, pd, pd);
+            para.setBackgroundColor(Color.parseColor("#F1F3F7"));
+            TextView en = new TextView(this);
+            en.setText(bold(t.en.get(i)));
+            en.setTextSize(17);
+            en.setTextColor(Color.parseColor("#1E2128"));
+            en.setLineSpacing(0, 1.15f);
+            TextView ua = new TextView(this);
+            ua.setText(bold(i < t.ua.size() ? t.ua.get(i) : ""));
+            ua.setTextSize(15);
+            ua.setTextColor(Color.parseColor("#55606E"));
+            ua.setVisibility(android.view.View.GONE);
+            ua.setPadding(0, Math.round(6 * d), 0, 0);
+            para.addView(en);
+            para.addView(ua);
+            para.setOnClickListener(v -> ua.setVisibility(ua.getVisibility() == android.view.View.GONE ? android.view.View.VISIBLE : android.view.View.GONE));
+            textBox.addView(para, lp(d, 6));
+        }
+
+        LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        Button listen = new Button(this);
+        listen.setText("▶ Прослухати");
+        listen.setAllCaps(false);
+        listen.setOnClickListener(v -> {
+            if (!ttsReady) { status.setText("Голос телефона ще не готовий. Спробуйте за кілька секунд."); return; }
+            if (tts.isSpeaking()) { tts.stop(); return; }
+            for (int i = 0; i < t.en.size(); i++) {
+                String plain = t.en.get(i).replace("**", "").replace("__", "");
+                tts.speak(plain, i == 0 ? android.speech.tts.TextToSpeech.QUEUE_FLUSH : android.speech.tts.TextToSpeech.QUEUE_ADD, null, "p" + i);
+            }
+        });
+        Button done = new Button(this);
+        done.setText(read ? "Прочитано ✓" : "Прочитала ✓");
+        done.setAllCaps(false);
+        done.setEnabled(!read);
+        done.setOnClickListener(v -> { Data.markRead(this, t.id); EnglishWidget.redrawAll(getApplicationContext()); renderText(); });
+        row.addView(listen, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+        row.addView(done, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+        textBox.addView(row, lp(d, 8));
+
+        LinearLayout nav = new LinearLayout(this);
+        nav.setOrientation(LinearLayout.HORIZONTAL);
+        Button newer = new Button(this);
+        newer.setText("← Новіший");
+        newer.setAllCaps(false);
+        newer.setEnabled(textIdx > 0);
+        newer.setOnClickListener(v -> { if (tts != null) tts.stop(); textIdx--; renderText(); });
+        Button older = new Button(this);
+        older.setText("Старіший →");
+        older.setAllCaps(false);
+        older.setEnabled(textIdx < data.texts.size() - 1);
+        older.setOnClickListener(v -> { if (tts != null) tts.stop(); textIdx++; renderText(); });
+        nav.addView(newer, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+        nav.addView(older, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+        textBox.addView(nav, lp(d, 2));
+        textBox.addView(text("Текст " + (textIdx + 1) + " з " + data.texts.size(), 13, false));
     }
 
     // ---- Listening: 3 stories at a time; "Прибрати" puts the next one from the list in its place ----

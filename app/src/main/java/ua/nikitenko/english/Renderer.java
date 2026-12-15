@@ -33,6 +33,7 @@ public class Renderer {
     static final int BAD = Color.parseColor("#FF8A80");
     static final int LINE = Color.parseColor("#6A7080");
     static final int NOT_YET = Color.parseColor("#E0703C");
+    static final int TRAINER = Color.parseColor("#3D7BFF");
 
     public static Bitmap render(Context ctx, int w, int h, float d) {
         Data data = Data.get(ctx);
@@ -71,6 +72,7 @@ public class Renderer {
         String streak = st > 0 ? "Серія: " + st + " " + days(st) + " поспіль" : "Серія: почни сьогодні";
         if (s.testDone) streak += " · тест ✓";
         if (!s.hard.isEmpty()) streak += " · повторити: " + s.hard.size();
+        if (Data.newText(ctx) != null) streak = "📖 Новий текст тижня · " + streak;
         drawFit(c, streak, x0, y + 14 * d, x1 - x0, paint(14 * d, TEXT, false));
         y += 22 * d;
 
@@ -147,16 +149,17 @@ public class Renderer {
         // --- 4 buttons, in the places of the tap zones ---
         String[] labels;
         int filled;
-        if (!s.test) { labels = s.open ? new String[]{"Знаю ✓", "Ще ні", "Слухати", "Тренажер"} : new String[]{"Переклад", "Тест", "Слухати", "Тренажер"}; filled = 0; }
+        if (!s.test) { labels = s.open ? new String[]{"Знаю ✓", "Ще ні", "Слухати", "Тренажер ▶"} : new String[]{"Переклад", "Тест", "Слухати", "Тренажер ▶"}; filled = 0; }
         else if (s.answer < 0) { labels = new String[]{"A", "B", "C", "D"}; filled = -1; }
-        else { labels = new String[]{"Ще тест", "Слова", "Слухати", "Тренажер"}; filled = 0; }
+        else { labels = new String[]{"Ще тест", "Слова", "Слухати", "Тренажер ▶"}; filled = 0; }
         float bg = 6 * d, bw = (wide - 3 * bg) / 4f;
         for (int i = 0; i < 4; i++) {
             RectF r = new RectF(x0 + i * (bw + bg), btnTop, x0 + i * (bw + bg) + bw, btnTop + btnH);
-            boolean fill = i == filled || filled == -1;
+            boolean trainer = labels[i].startsWith("Тренажер");
+            boolean fill = i == filled || filled == -1 || trainer;
             if (fill) {
                 p.setStyle(Paint.Style.FILL);
-                p.setColor(i == filled ? YELLOW : Color.parseColor("#3A3F4C"));
+                p.setColor(trainer ? TRAINER : i == filled ? YELLOW : Color.parseColor("#3A3F4C"));
                 c.drawRoundRect(r, btnH / 2, btnH / 2, p);
             } else {
                 p.setStyle(Paint.Style.STROKE);
@@ -165,7 +168,7 @@ public class Renderer {
                 c.drawRoundRect(r, btnH / 2, btnH / 2, p);
             }
             p.setStyle(Paint.Style.FILL);
-            TextPaint bt = paint(14 * d, i == filled ? BG : TEXT, true);
+            TextPaint bt = paint(14 * d, i == filled && !trainer ? BG : TEXT, true);
             String label = labels[i];
             float tw = bt.measureText(label);
             if (tw > bw - 10 * d) { bt.setTextSize(bt.getTextSize() * (bw - 10 * d) / tw); tw = bt.measureText(label); }
