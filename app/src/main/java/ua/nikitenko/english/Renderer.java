@@ -113,28 +113,31 @@ public class Renderer {
             Data.Word word = s.word(data, s.cur);
             if (word == null) word = data.words.get(0);
             if (s.hard.contains(word.w)) y = block(c, "Повторення", paint(12 * d, NOT_YET, true), wide, x0, y, bottom, 1, 0);
-            y = block(c, word.w, paint(26 * d, TEXT, true), wide, x0, y, bottom, 2, 0);
+            boolean ua = s.uaFirst(s.cur);
             if (s.open) {
+                y = block(c, word.w, paint(26 * d, TEXT, true), wide, x0, y, bottom, 2, 0);
                 y = block(c, word.ua, paint(16 * d, YELLOW, false), wide, x0, y + 2 * d, bottom, 2, 0);
                 y = block(c, word.ex, paint(13 * d, TEXT, false), wide, x0, y + 6 * d, bottom, 3, 0);
                 block(c, word.exua, paint(13 * d, TEXT2, false), wide, x0, y + 2 * d, bottom, 3, 0);
+            } else if (ua) {
+                y = block(c, word.ua, paint(22 * d, TEXT, true), wide, x0, y, bottom, 2, 0);
+                block(c, "Як це англійською? Згадай, потім натисни «Переклад»", paint(14 * d, TEXT2, false), wide, x0, y + 4 * d, bottom, 2, 0);
             } else {
+                y = block(c, word.w, paint(26 * d, TEXT, true), wide, x0, y, bottom, 2, 0);
                 block(c, "Згадай переклад, потім натисни «Переклад»", paint(14 * d, TEXT2, false), wide, x0, y + 2 * d, bottom, 2, 0);
             }
         } else {
             Data.Test t = data.tests.get(s.testIndex(data.tests.size()));
-            boolean swap = ((s.day + s.testShift) & 1) == 1;
-            String a = swap ? t.no.get(0) : t.ok, b = swap ? t.ok : t.no.get(0);
-            int right = swap ? 1 : 0;
+            String[] opts = State.options(t, s.day + s.testShift);
+            int right = java.util.Arrays.asList(opts).indexOf(t.ok);
             y = block(c, t.t + " · обери переклад", paint(12 * d, TEXT2, false), wide, x0, y, bottom, 1, 0);
-            y = block(c, t.ua, paint(15 * d, TEXT, true), wide, x0, y + 2 * d, bottom, 3, 0);
-            int ca = TEXT, cb = TEXT;
-            if (s.answer >= 0) {
-                ca = right == 0 ? OK : s.answer == 0 ? BAD : TEXT2;
-                cb = right == 1 ? OK : s.answer == 1 ? BAD : TEXT2;
+            y = block(c, t.ua, paint(15 * d, TEXT, true), wide, x0, y + 2 * d, bottom, 2, 0);
+            String letters = "ABCD";
+            for (int i = 0; i < opts.length; i++) {
+                int col = TEXT;
+                if (s.answer >= 0) col = i == right ? OK : i == s.answer ? BAD : TEXT2;
+                y = block(c, letters.charAt(i) + ") " + opts[i], paint(13 * d, col, false), wide, x0, y + (i == 0 ? 6 : 3) * d, bottom, 2, 0);
             }
-            y = block(c, "A) " + a, paint(13 * d, ca, false), wide, x0, y + 6 * d, bottom, 3, 0);
-            y = block(c, "B) " + b, paint(13 * d, cb, false), wide, x0, y + 4 * d, bottom, 3, 0);
             if (s.answer >= 0) {
                 String verdict = (s.answer == right ? "Правильно! " : "Не зовсім. ") + t.tip;
                 block(c, verdict, paint(12 * d, s.answer == right ? OK : BAD, false), wide, x0, y + 6 * d, bottom, 3, 0);
@@ -145,12 +148,12 @@ public class Renderer {
         String[] labels;
         int filled;
         if (!s.test) { labels = s.open ? new String[]{"Знаю ✓", "Ще ні", "Слухати", "Тренажер"} : new String[]{"Переклад", "Тест", "Слухати", "Тренажер"}; filled = 0; }
-        else if (s.answer < 0) { labels = new String[]{"A", "B", "Слухати", "Слова"}; filled = -1; }
+        else if (s.answer < 0) { labels = new String[]{"A", "B", "C", "D"}; filled = -1; }
         else { labels = new String[]{"Ще тест", "Слова", "Слухати", "Тренажер"}; filled = 0; }
         float bg = 6 * d, bw = (wide - 3 * bg) / 4f;
         for (int i = 0; i < 4; i++) {
             RectF r = new RectF(x0 + i * (bw + bg), btnTop, x0 + i * (bw + bg) + bw, btnTop + btnH);
-            boolean fill = i == filled || (filled == -1 && i < 2);
+            boolean fill = i == filled || filled == -1;
             if (fill) {
                 p.setStyle(Paint.Style.FILL);
                 p.setColor(i == filled ? YELLOW : Color.parseColor("#3A3F4C"));
@@ -183,11 +186,12 @@ public class Renderer {
         if (st > 0) sb.append("Серія ").append(st).append(" ").append(days(st)).append(". ");
         if (!s.test) {
             Data.Word w = s.word(data, s.cur);
-            if (w != null) sb.append("Слово ").append(s.cur + 1).append(" з 5: ").append(w.w).append(". ");
+            if (w != null && s.uaFirst(s.cur) && !s.open) sb.append("Слово ").append(s.cur + 1).append(" з 5 українською: ").append(w.ua).append(". ");
+            else if (w != null) sb.append("Слово ").append(s.cur + 1).append(" з 5: ").append(w.w).append(". ");
             if (w != null && s.open) sb.append("Переклад: ").append(w.ua).append(". ");
             sb.append("Кнопки: ").append(s.open ? "Знаю, Ще ні" : "Переклад, Тест").append(", Слухати, Тренажер.");
         } else {
-            sb.append("Тест на часи. Кнопки внизу: ").append(s.answer < 0 ? "A, B, Слухати, Слова." : "Ще тест, Слова, Слухати, Тренажер.");
+            sb.append("Тест на часи. Кнопки внизу: ").append(s.answer < 0 ? "A, B, C, D." : "Ще тест, Слова, Слухати, Тренажер.");
         }
         return sb.toString();
     }

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-16",
+ "version": "2026-12-16b",
  "trainer": "https://claude.ai/artifact/KWS6v27hUxBeH7HjJiYQpi",
  "words": [
   {
@@ -1690,7 +1690,8 @@
    "ok": "She said she would finish the assignment by Friday.",
    "no": [
     "She said she will finish the assignment by Friday.",
-    "She said she finished the assignment by Friday."
+    "She said she finished the assignment by Friday.",
+    "She said she would finished the assignment by Friday."
    ],
    "tip": "Після said будуще зсувається в минуле: will → would."
   },
@@ -1700,7 +1701,8 @@
    "ok": "I thought the meeting was about to start.",
    "no": [
     "I thought the meeting is about to start.",
-    "I thought the meeting will be about to start."
+    "I thought the meeting will be about to start.",
+    "I thought the meeting was about starting."
    ],
    "tip": "Після thought теперішній час стає минулим: is → was."
   },
@@ -1710,7 +1712,8 @@
    "ok": "We have already mulled over your suggestions.",
    "no": [
     "We already have mull over your suggestions.",
-    "We had already mulling over your suggestions."
+    "We had already mulling over your suggestions.",
+    "We have already mull over your suggestions."
    ],
    "tip": "already + have + 3-тя форма: результат є зараз."
   },
@@ -1720,7 +1723,8 @@
    "ok": "When we arrived, the police had already given the all-clear.",
    "no": [
     "When we arrived, the police have already given the all-clear.",
-    "When we arrived, the police already give the all-clear."
+    "When we arrived, the police already give the all-clear.",
+    "When we arrived, the police had already gave the all-clear."
    ],
    "tip": "Дія, що сталася раніше за іншу дію в минулому: had + 3-тя форма."
   },
@@ -1730,7 +1734,8 @@
    "ok": "Had I known about the consequences, I would never have agreed.",
    "no": [
     "If I knew about the consequences, I would never agree.",
-    "Had I know about the consequences, I will never agree."
+    "Had I know about the consequences, I will never agree.",
+    "If I had known about the consequences, I would never agree."
    ],
    "tip": "Інверсія Had I known = If I had known. Друга частина: would have + 3-тя форма."
   },
@@ -1740,7 +1745,8 @@
    "ok": "If I could choose a superpower, it would be invisibility.",
    "no": [
     "If I can choose a superpower, it will be invisibility.",
-    "If I could choose a superpower, it will be invisibility."
+    "If I could choose a superpower, it will be invisibility.",
+    "If I would choose a superpower, it would be invisibility."
    ],
    "tip": "Нереальна умова зараз: If + минулий час, would + дієслово."
   },
@@ -1750,7 +1756,8 @@
    "ok": "The accident was caused by the driver's negligence.",
    "no": [
     "The accident caused by the driver's negligence.",
-    "The accident was causing by the driver's negligence."
+    "The accident was causing by the driver's negligence.",
+    "The accident has caused by the driver's negligence."
    ],
    "tip": "Пасив: was/were + 3-тя форма, виконавець після by."
   },
@@ -1760,7 +1767,8 @@
    "ok": "The meeting was postponed until Friday.",
    "no": [
     "The meeting postponed until Friday.",
-    "The meeting has postpone until Friday."
+    "The meeting has postpone until Friday.",
+    "The meeting was postpone until Friday."
    ],
    "tip": "«Перенесли» без того, хто переніс — це пасив: was postponed."
   },
@@ -1770,7 +1778,8 @@
    "ok": "We have been crawling along this road for forty minutes.",
    "no": [
     "We are crawling along this road for forty minutes.",
-    "We crawl along this road for forty minutes."
+    "We crawl along this road for forty minutes.",
+    "We have crawling along this road for forty minutes."
    ],
    "tip": "Дія почалася раніше й триває досі + for: have been + -ing."
   },
@@ -1780,7 +1789,8 @@
    "ok": "Anger was simmering among annoyed drivers.",
    "no": [
     "Anger simmering among annoyed drivers.",
-    "Anger were simmering among annoyed drivers."
+    "Anger were simmering among annoyed drivers.",
+    "Anger has simmering among annoyed drivers."
    ],
    "tip": "Процес у минулому, що тривав: was + -ing."
   },
@@ -1790,7 +1800,8 @@
    "ok": "By next year, I will have reached a C1 level.",
    "no": [
     "By next year, I will have reach a C1 level.",
-    "By next year, I have reached a C1 level."
+    "By next year, I have reached a C1 level.",
+    "By next year, I would reached a C1 level."
    ],
    "tip": "By + момент у майбутньому: will have + 3-тя форма."
   },
@@ -1800,7 +1811,8 @@
    "ok": "He asked if I had borrowed the charger.",
    "no": [
     "He asked did I borrow the charger.",
-    "He asked if I borrow the charger."
+    "He asked if I borrow the charger.",
+    "He asked if had I borrowed the charger."
    ],
    "tip": "У непрямому питанні немає do/did, а час зсувається: borrowed → had borrowed."
   },
@@ -1810,7 +1822,8 @@
    "ok": "You should have mulled it over earlier.",
    "no": [
     "You should mulled it over earlier.",
-    "You should had mulled it over earlier."
+    "You should had mulled it over earlier.",
+    "You should of mulled it over earlier."
    ],
    "tip": "Жаль або докір про минуле: should have + 3-тя форма."
   },
@@ -1820,7 +1833,8 @@
    "ok": "Hardly had we left when the tailback started.",
    "no": [
     "Hardly we had left when the tailback started.",
-    "Hardly did we left when the tailback started."
+    "Hardly did we left when the tailback started.",
+    "Hardly had we leave when the tailback started."
    ],
    "tip": "Hardly на початку речення → інверсія: Hardly had we + 3-тя форма."
   },
@@ -1830,7 +1844,8 @@
    "ok": "I can't even fathom why they closed the road.",
    "no": [
     "I even can't fathom why they closed the road.",
-    "I can't fathom even why did they close the road."
+    "I can't fathom even why did they close the road.",
+    "Even I can't fathom why did they close the road."
    ],
    "tip": "even стоїть після can't, перед основним дієсловом."
   },
@@ -1840,7 +1855,8 @@
    "ok": "I used to be scared of driving on the motorway.",
    "no": [
     "I use to be scared of driving on the motorway.",
-    "I was used to be scared of driving on the motorway."
+    "I was used to be scared of driving on the motorway.",
+    "I used to being scared of driving on the motorway."
    ],
    "tip": "Минула звичка або стан, якого вже немає: used to + дієслово."
   },
@@ -1850,7 +1866,8 @@
    "ok": "This report has already been commissioned by the bank.",
    "no": [
     "This report has already commissioned by the bank.",
-    "This report already was been commissioned by the bank."
+    "This report already was been commissioned by the bank.",
+    "This report has already being commissioned by the bank."
    ],
    "tip": "Пасив + Present Perfect: has been + 3-тя форма."
   },
@@ -1860,7 +1877,8 @@
    "ok": "I knew he wouldn't agree to change the plan.",
    "no": [
     "I knew he won't agree to change the plan.",
-    "I knew he doesn't agree to change the plan."
+    "I knew he doesn't agree to change the plan.",
+    "I knew he wouldn't agreed to change the plan."
    ],
    "tip": "Після knew: won't → wouldn't."
   },
@@ -1870,7 +1888,8 @@
    "ok": "If you encounter any issues, don't hesitate to call me.",
    "no": [
     "If you will encounter any issues, don't hesitate to call me.",
-    "If you encountered any issues, don't hesitate calling me."
+    "If you encountered any issues, don't hesitate calling me.",
+    "If you encounter any issues, don't hesitate call me."
    ],
    "tip": "Реальна умова: після if — теперішній час, не will."
   },
@@ -1880,7 +1899,8 @@
    "ok": "The manager said that we had to assess the risks.",
    "no": [
     "The manager said that we must to assess the risks.",
-    "The manager said that we have assessed the risks."
+    "The manager said that we have assessed the risks.",
+    "The manager said that we has to assess the risks."
    ],
    "tip": "must у непрямій мові часто стає had to."
   },
@@ -1890,7 +1910,8 @@
    "ok": "I didn't recognize him at first — his appearance had changed.",
    "no": [
     "I didn't recognize him at first — his appearance has changed.",
-    "I don't recognize him at first — his appearance changed."
+    "I don't recognize him at first — his appearance changed.",
+    "I didn't recognized him at first — his appearance had changed."
    ],
    "tip": "Зміна відбулася раніше за момент «не впізнала»: had changed."
   },
@@ -1900,7 +1921,8 @@
    "ok": "Repairs have depleted my savings by almost half.",
    "no": [
     "Repairs have deplete my savings by almost half.",
-    "Repairs depleting my savings by almost half."
+    "Repairs depleting my savings by almost half.",
+    "Repairs had deplete my savings by almost half."
    ],
    "tip": "Наслідок відчутний зараз: have + 3-тя форма."
   },
@@ -1910,7 +1932,8 @@
    "ok": "I wish I hadn't left my charger at home.",
    "no": [
     "I wish I didn't leave my charger at home.",
-    "I wish I haven't left my charger at home."
+    "I wish I haven't left my charger at home.",
+    "I wish I wouldn't leave my charger at home."
    ],
    "tip": "Жаль про минуле: wish + Past Perfect."
   },
@@ -1920,7 +1943,8 @@
    "ok": "Feedback from small clients mustn't be overlooked.",
    "no": [
     "Feedback from small clients mustn't overlook.",
-    "Feedback from small clients mustn't be overlook."
+    "Feedback from small clients mustn't be overlook.",
+    "Feedback from small clients mustn't been overlooked."
    ],
    "tip": "Модальне + be + 3-тя форма."
   },
@@ -1930,7 +1954,8 @@
    "ok": "I was going to make a complaint, but I changed my mind.",
    "no": [
     "I am going to make a complaint, but I changed my mind.",
-    "I going to make a complaint, but I changed my mind."
+    "I going to make a complaint, but I changed my mind.",
+    "I was going to made a complaint, but I changed my mind."
    ],
    "tip": "Намір у минулому, що не здійснився: was going to."
   },
@@ -1940,7 +1965,8 @@
    "ok": "If you hadn't overlooked the feedback, we would have avoided the problem.",
    "no": [
     "If you didn't overlook the feedback, we would avoid the problem.",
-    "If you hadn't overlooked the feedback, we will have avoided the problem."
+    "If you hadn't overlooked the feedback, we will have avoided the problem.",
+    "If you haven't overlooked the feedback, we would have avoided the problem."
    ],
    "tip": "If + had + 3-тя форма, would have + 3-тя форма."
   },
@@ -1950,7 +1976,8 @@
    "ok": "Never before have I seen such a long tailback.",
    "no": [
     "Never before I have seen such a long tailback.",
-    "Never before I saw such a long tailback."
+    "Never before I saw such a long tailback.",
+    "Never before I had seen such a long tailback."
    ],
    "tip": "Never before на початку → інверсія: have I seen."
   },
@@ -1960,7 +1987,8 @@
    "ok": "My uncle retired last year.",
    "no": [
     "My uncle has retired last year.",
-    "My uncle had retired last year."
+    "My uncle had retired last year.",
+    "My uncle is retired last year."
    ],
    "tip": "З last year — завжди Past Simple."
   },
@@ -1970,7 +1998,8 @@
    "ok": "This time tomorrow, I will be sewing a costume for my daughter.",
    "no": [
     "This time tomorrow, I sew a costume for my daughter.",
-    "This time tomorrow, I will sewing a costume for my daughter."
+    "This time tomorrow, I will sewing a costume for my daughter.",
+    "This time tomorrow, I will be sew a costume for my daughter."
    ],
    "tip": "Процес у конкретний момент майбутнього: will be + -ing."
   },
@@ -1980,7 +2009,8 @@
    "ok": "She said she was fed up with the morning hold-ups.",
    "no": [
     "She said she is fed up of the morning hold-ups.",
-    "She said she will be fed up with the morning hold-ups."
+    "She said she will be fed up with the morning hold-ups.",
+    "She said she was fed up of the morning hold-ups."
    ],
    "tip": "is → was; і пам'ятай: fed up with."
   }

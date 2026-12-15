@@ -81,9 +81,10 @@ public class EnglishWidget extends AppWidgetProvider {
             }
         } else {
             if (s.answer < 0) {
-                if (zone == Z1) { s.answer = 0; s.testDone = true; }
-                else if (zone == Z2) { s.answer = 1; s.testDone = true; }
-                else if (zone == Z4) { s.test = false; }
+                Data.Test t = d.tests.get(s.testIndex(d.tests.size()));
+                int n = State.options(t, s.day + s.testShift).length;
+                int pick = zone - Z1;   // A, B, C, D
+                if (pick >= 0 && pick < n) { s.answer = pick; s.testDone = true; }
             } else {
                 if (zone == Z1) { s.testShift++; s.answer = -1; }
                 else if (zone == Z2) { s.test = false; s.answer = -1; s.testShift++; }
@@ -95,7 +96,7 @@ public class EnglishWidget extends AppWidgetProvider {
     /**
      * The bottom row, by state:
      * words: Переклад | Тест | Слухати | Тренажер;  translation shown: Знаю | Ще ні | Слухати | Тренажер;
-     * test: A | B | Слухати | Слова;  test answered: Ще тест | Слова | Слухати | Тренажер.
+     * test: A | B | C | D;  test answered: Ще тест | Слова | Слухати | Тренажер.
      * "Слухати" opens the listening part of the app, "Тренажер" opens the trainer.
      */
     static int trainerZone(State s) {
@@ -145,7 +146,8 @@ public class EnglishWidget extends AppWidgetProvider {
         int tz = trainerZone(s);
         int[] views = {R.id.zone1, R.id.zone2, R.id.zone3, R.id.zone4};
         for (int z = Z1; z <= Z4; z++) {
-            PendingIntent pi = z == Z3 ? listenIntent(ctx) : z == tz ? trainerIntent(ctx) : tapIntent(ctx, z);
+            boolean asking = s.test && s.answer < 0;
+            PendingIntent pi = z == Z3 && !asking ? listenIntent(ctx) : z == tz ? trainerIntent(ctx) : tapIntent(ctx, z);
             rv.setOnClickPendingIntent(views[z - 1], pi);
         }
         mgr.updateAppWidget(id, rv);

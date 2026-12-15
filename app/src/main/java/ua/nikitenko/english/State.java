@@ -116,6 +116,18 @@ public class State {
         return null;
     }
 
+    /** Every other word starts in Ukrainian: then the task is to recall the English word. */
+    public boolean uaFirst(int k) { return ((k + day) & 1) == 1; }
+
+    /** The 4 answers of the test on screen, in a fixed shuffled order, and which one is right. */
+    public static String[] options(Data.Test t, long seed) {
+        java.util.List<String> o = new java.util.ArrayList<>();
+        o.add(t.ok);
+        for (String n : t.no) if (o.size() < 4) o.add(n);
+        java.util.Collections.shuffle(o, new java.util.Random(seed * 7919L + 13));
+        return o.toArray(new String[0]);
+    }
+
     public int testIndex(int total) {
         if (total == 0) return 0;
         return (int) (((day + testShift) % total + total) % total);
