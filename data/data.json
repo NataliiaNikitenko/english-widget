@@ -1,5 +1,5 @@
 {
- "version": "2026-12-16d-yt",
+ "version": "2026-12-20-w7",
  "trainer": "https://claude.ai/artifact/KWS6v27hUxBeH7HjJiYQpi",
  "words": [
   {
@@ -2296,6 +2296,28 @@
  ],
  "listeningSource": "Lovely English Stories (YouTube)",
  "texts": [
+  {
+   "id": "2026-12-20",
+   "date": "2026-12-20",
+   "week": 7,
+   "title": "A Letter from the Marsh House",
+   "genre": "Letter",
+   "grammar": "Used to · Wish · Passive with modals · Past Perfect · Future Perfect Passive",
+   "en": [
+    "Dear Iryna, I have been meaning to write for months, but I kept telling myself the letter could be written once the house was finished. It never will be, so here I am. Since Andriy **retired** in spring, we have been living in the old house by the **marsh**, and you would hardly recognise me: I used to spend my days in meetings, and now I spend them on **chores**.",
+    "Do you remember our **boarding school**, and how we used to **swear** we would never live in the countryside? I still have the **teddy bear** whose ear you had **sewn** back on in our first winter, though it is so **wrinkled** now that it could easily be mistaken for a potato. Funny which **belongings** survive every move.",
+    "Everything here must be done by hand. The roof has to be repaired before the snow, and the stove should have been cleaned years ago, which is pure **negligence** on the previous owners' part. Yesterday I walked to the **butcher's** along the **ridge** while a **blanket** of fog lay over the fields. Then I baked a **pastry** for the first time in my life, and it tasted of **clay**.",
+    "I wish you could meet the people here. At first I took their **aloofness** for **apathy**, and I was **fed up** with being treated like a stranger. But I had misjudged them: they simply needed time. Our acquaintance has slowly **evolved** into friendship, and now a neighbour brings me milk every morning.",
+    "I wish I hadn't been so **immature** at school and had let go of my silly **hang-ups** earlier. Anyway, the kettle is **about to** boil, the tea will soon be **brewed**, and I'm **keen** to hear your news. Come in spring: the sofa bed will have been made up for you by then. With love, Oksana"
+   ],
+   "ua": [
+    "Люба Ірино! Я вже кілька місяців збираюся тобі написати, але все переконувала себе, що лист можна буде написати, щойно в будинку закінчиться ремонт. Він не закінчиться ніколи, тож ось я пишу. Відтоді як Андрій навесні **вийшов на пенсію**, ми живемо в старому будинку біля **болота**, і ти навряд чи мене впізнала б: колись я проводила дні на нарадах, а тепер — за **хатніми справами**.",
+    "Пам'ятаєш нашу **школу-інтернат** і як ми колись **присягалися**, що ніколи не житимемо в селі? У мене досі є **плюшевий ведмедик**, якому ти **пришила** вухо нашої першої зими, хоча тепер він такий **зморщений**, що його легко сплутати з картоплиною. Дивно, які **речі** переживають кожен переїзд.",
+    "Тут усе треба робити власноруч. Дах мусять полагодити до снігу, а піч слід було почистити ще багато років тому — чиста **недбалість** попередніх власників. Учора я ходила до **м'ясної крамниці** вздовж **хребта**, а над полями лежала **ковдра** туману. Потім я вперше в житті спекла **листковий пиріг**, і він мав присмак **глини**.",
+    "Шкода, що ти не можеш познайомитися з тутешніми людьми. Спершу я сприймала їхню **відстороненість** за **байдужість**, і мені **набридло**, що до мене ставляться як до чужої. Але я помилялася щодо них: їм просто потрібен був час. Наше знайомство поволі **переросло** в дружбу, і тепер сусідка щоранку приносить мені молоко.",
+    "Шкода, що в школі я була такою **незрілою** і не позбулася своїх дурних **комплексів** раніше. Хай там як, чайник **ось-ось** закипить, чай незабаром буде **заварено**, а мені **дуже хочеться** почути твої новини. Приїжджай навесні: на той час диван-ліжко для тебе вже буде застелене. З любов'ю, Оксана"
+   ]
+  },
   {
    "id": "w6",
    "date": "",
