@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22-home-collective",
+ "version": "2026-12-26-make-do",
  "trainer": "https://claude.ai/artifact/KWS6v27hUxBeH7HjJiYQpi",
  "words": [
   {
@@ -1825,6 +1825,215 @@
  ],
  "tests": [
   {
+   "t": "Перший умовний",
+   "ua": "Якщо виникнуть проблеми, не вагайся мені телефонувати.",
+   "ok": "If you encounter any issues, don't hesitate to call me.",
+   "no": [
+    "If you will encounter any issues, don't hesitate to call me.",
+    "If you encountered any issues, don't hesitate calling me.",
+    "If you encounter any issues, don't hesitate call me."
+   ],
+   "tip": "Реальна умова: після if — теперішній час, не will."
+  },
+  {
+   "t": "Непряма мова",
+   "ua": "Керівниця сказала, що ми мусимо оцінити ризики.",
+   "ok": "The manager said that we had to assess the risks.",
+   "no": [
+    "The manager said that we must to assess the risks.",
+    "The manager said that we have assessed the risks.",
+    "The manager said that we has to assess the risks."
+   ],
+   "tip": "must у непрямій мові часто стає had to."
+  },
+  {
+   "t": "Збірні іменники",
+   "ua": "Уся його історія була суцільною брехнею.",
+   "ok": "His whole story was a pack of lies.",
+   "no": [
+    "His whole story was a flock of lies.",
+    "His whole story was a panel of lies.",
+    "His whole story was a fleet of lies."
+   ],
+   "tip": "Про брехню кажуть a pack of lies. A pack of cards — колода карт."
+  },
+  {
+   "t": "Збірні іменники",
+   "ua": "Хтось бачив велику в'язку ключів?",
+   "ok": "Has anyone seen a big bunch of keys?",
+   "no": [
+    "Has anyone seen a big flock of keys?",
+    "Has anyone seen a big herd of keys?",
+    "Has anyone seen a big panel of keys?"
+   ],
+   "tip": "В'язка ключів чи бананів — a bunch of."
+  },
+  {
+   "t": "Збірні іменники",
+   "ua": "На столі лежав стос листів.",
+   "ok": "There was a stack of letters on the table.",
+   "no": [
+    "There was a herd of letters on the table.",
+    "There was a fleet of letters on the table.",
+    "There was a panel of letters on the table."
+   ],
+   "tip": "Речі, складені одна на одну, — a stack of."
+  },
+  {
+   "t": "Слова: дім",
+   "ua": "Усі книжки охайно розставлені за абеткою.",
+   "ok": "All the books are neatly arranged in alphabetical order.",
+   "no": [
+    "All the books are neat arranged in alphabetical order.",
+    "All the books are neatly arranging in alphabetical order.",
+    "All the books are neatly arrange in alphabetical order."
+   ],
+   "tip": "Перед arranged потрібен прислівник: neat → neatly."
+  },
+  {
+   "t": "Make / Do",
+   "ua": "Уже дев'ята. Почнімо!",
+   "ok": "It's nine already. Let's make a start!",
+   "no": [
+    "It's nine already. Let's do a start!",
+    "It's nine already. Let's take a start!",
+    "It's nine already. Let's have a start!"
+   ],
+   "tip": "Почати справу — make a start."
+  },
+  {
+   "t": "Слова: дім",
+   "ua": "Ремонт був дорогий, але вартий того.",
+   "ok": "The repair was expensive but worth it.",
+   "no": [
+    "The repair was expensive but worth of it.",
+    "The repair was expensive but worthy it.",
+    "The repair was expensive but worth to it."
+   ],
+   "tip": "Після worth прийменник не потрібен: worth it."
+  },
+  {
+   "t": "Make / Do",
+   "ua": "Я хочу забронювати столик на двох.",
+   "ok": "I'd like to make a reservation for two.",
+   "no": [
+    "I'd like to do a reservation for two.",
+    "I'd like to take a reservation for two.",
+    "I'd like to put a reservation for two."
+   ],
+   "tip": "Забронювати — make a reservation."
+  },
+  {
+   "t": "Збірні іменники",
+   "ua": "Дедалі більше доказів, що рух корисний.",
+   "ok": "There is a growing body of evidence that exercise is good for you.",
+   "no": [
+    "There is a growing body of evidences that exercise is good for you.",
+    "There is a growing mob of evidence that exercise is good for you.",
+    "There is a growing panel of evidence that exercise is good for you."
+   ],
+   "tip": "Сукупність доказів — a body of evidence. Evidence не має множини."
+  },
+  {
+   "t": "Make / Do",
+   "ua": "Моя донька робить уроки одразу після школи.",
+   "ok": "My daughter does her homework right after school.",
+   "no": [
+    "My daughter makes her homework right after school.",
+    "My daughter gives her homework right after school.",
+    "My daughter is made her homework right after school."
+   ],
+   "tip": "Уроки, хатні справи, робота — do: do homework."
+  },
+  {
+   "t": "Збірні іменники",
+   "ua": "Дорогу перекрила отара овець.",
+   "ok": "A flock of sheep was blocking the road.",
+   "no": [
+    "A fleet of sheep was blocking the road.",
+    "A panel of sheep was blocking the road.",
+    "A stack of sheep was blocking the road."
+   ],
+   "tip": "Вівці й птахи — a flock of."
+  },
+  {
+   "t": "Make / Do",
+   "ua": "Ми ведемо справи з цією компанією вже п'ять років.",
+   "ok": "We have been doing business with this company for five years.",
+   "no": [
+    "We have been making business with this company for five years.",
+    "We have been taking business with this company for five years.",
+    "We have been done business with this company for five years."
+   ],
+   "tip": "Вести справи з кимось — do business with."
+  },
+  {
+   "t": "Збірні іменники",
+   "ua": "Повз нас проїхала колона чорних машин.",
+   "ok": "A fleet of black cars drove past us.",
+   "no": [
+    "A flock of black cars drove past us.",
+    "A herd of black cars drove past us.",
+    "A stack of black cars drove past us."
+   ],
+   "tip": "Кораблі й машини — a fleet of."
+  },
+  {
+   "t": "Make / Do",
+   "ua": "Ніхто не може робити прогнози на наступний рік.",
+   "ok": "Nobody can make predictions about next year.",
+   "no": [
+    "Nobody can do predictions about next year.",
+    "Nobody can take predictions about next year.",
+    "Nobody can say predictions about next year."
+   ],
+   "tip": "Робити прогноз — make a prediction."
+  },
+  {
+   "t": "Past Perfect",
+   "ua": "Я не одразу його впізнала — його зовнішність змінилася.",
+   "ok": "I didn't recognize him at first — his appearance had changed.",
+   "no": [
+    "I didn't recognize him at first — his appearance has changed.",
+    "I don't recognize him at first — his appearance changed.",
+    "I didn't recognized him at first — his appearance had changed."
+   ],
+   "tip": "Зміна відбулася раніше за момент «не впізнала»: had changed."
+  },
+  {
+   "t": "Make / Do",
+   "ua": "Я завжди стежу за тим, щоб відповідати клієнтам того ж дня.",
+   "ok": "I always make a point of answering clients the same day.",
+   "no": [
+    "I always do a point of answering clients the same day.",
+    "I always take a point of answering clients the same day.",
+    "I always have a point of answering clients the same day."
+   ],
+   "tip": "Взяти собі за правило, обов'язково щось робити — make a point of + -ing."
+  },
+  {
+   "t": "Збірні іменники",
+   "ua": "Ми отримали зливу скарг.",
+   "ok": "We have received a flood of complaints.",
+   "no": [
+    "We have received a flood of complains.",
+    "We have received a panel of complaints.",
+    "We have received a herd of complaints."
+   ],
+   "tip": "Дуже багато скарг одразу — a flood of. Іменник — complaint, дієслово — complain."
+  },
+  {
+   "t": "Make / Do",
+   "ua": "Ти робиш щось особливе на вихідних?",
+   "ok": "Are you doing anything special at the weekend?",
+   "no": [
+    "Are you making anything special at the weekend?",
+    "Are you going anything special at the weekend?",
+    "Are you done anything special at the weekend?"
+   ],
+   "tip": "Something, anything, nothing — з do: do anything special."
+  },
+  {
    "t": "Present Perfect",
    "ua": "Ремонт зменшив мої заощадження майже вдвічі.",
    "ok": "Repairs have depleted my savings by almost half.",
@@ -1834,6 +2043,17 @@
     "Repairs had deplete my savings by almost half."
    ],
    "tip": "Наслідок відчутний зараз: have + 3-тя форма."
+  },
+  {
+   "t": "Make / Do",
+   "ua": "Така порада приносить більше шкоди, ніж користі.",
+   "ok": "Advice like that does more harm than good.",
+   "no": [
+    "Advice like that makes more harm than good.",
+    "Advice like that gives more harm than good.",
+    "Advice like that is made more harm than good."
+   ],
+   "tip": "Приносити більше шкоди, ніж користі — do more harm than good."
   },
   {
    "t": "Слова: дім",
@@ -1847,6 +2067,17 @@
    "tip": "Blind (іменник) — ролета, жалюзі. Інше значення blind — сліпий."
   },
   {
+   "t": "Make / Do",
+   "ua": "Рейс скасували, тож нам довелося шукати інший варіант.",
+   "ok": "The flight was cancelled, so we had to make other arrangements.",
+   "no": [
+    "The flight was cancelled, so we had to do other arrangements.",
+    "The flight was cancelled, so we had to take other arrangements.",
+    "The flight was cancelled, so we had to have other arrangements."
+   ],
+   "tip": "Домовлятися, організовувати — make arrangements."
+  },
+  {
    "t": "Wish",
    "ua": "Шкода, що я залишила зарядку вдома.",
    "ok": "I wish I hadn't left my charger at home.",
@@ -1856,6 +2087,17 @@
     "I wish I wouldn't leave my charger at home."
    ],
    "tip": "Жаль про минуле: wish + Past Perfect."
+  },
+  {
+   "t": "Make / Do",
+   "ua": "Зачекай, мені треба зробити зачіску.",
+   "ok": "Wait a minute, I need to do my hair.",
+   "no": [
+    "Wait a minute, I need to make my hair.",
+    "Wait a minute, I need to build my hair.",
+    "Wait a minute, I need to take my hair."
+   ],
+   "tip": "Зачіска й макіяж — do: do my hair, do my make-up."
   },
   {
    "t": "Збірні іменники",
@@ -1869,6 +2111,17 @@
    "tip": "Кілька невдач чи атак поспіль — a string of."
   },
   {
+   "t": "Make / Do",
+   "ua": "Чаю немає, тож доведеться обійтися кавою.",
+   "ok": "There's no tea, so we'll have to make do with coffee.",
+   "no": [
+    "There's no tea, so we'll have to do make with coffee.",
+    "There's no tea, so we'll have to make with coffee.",
+    "There's no tea, so we'll have to do made with coffee."
+   ],
+   "tip": "Обійтися тим, що є, — make do with."
+  },
+  {
    "t": "Пасив із модальним",
    "ua": "Відгуки малих клієнтів не можна оминати увагою.",
    "ok": "Feedback from small clients mustn't be overlooked.",
@@ -1878,6 +2131,17 @@
     "Feedback from small clients mustn't been overlooked."
    ],
    "tip": "Модальне + be + 3-тя форма."
+  },
+  {
+   "t": "Make / Do",
+   "ua": "Вона припустилася помилки, але зробила все, що могла.",
+   "ok": "She made a mistake, but she did her best.",
+   "no": [
+    "She did a mistake, but she made her best.",
+    "She made a mistake, but she made her best.",
+    "She did a mistake, but she did her best."
+   ],
+   "tip": "Помилка — make a mistake. Старатися з усіх сил — do your best."
   },
   {
    "t": "Збірні іменники",
@@ -2351,138 +2615,6 @@
     "I knew he wouldn't agreed to change the plan."
    ],
    "tip": "Після knew: won't → wouldn't."
-  },
-  {
-   "t": "Перший умовний",
-   "ua": "Якщо виникнуть проблеми, не вагайся мені телефонувати.",
-   "ok": "If you encounter any issues, don't hesitate to call me.",
-   "no": [
-    "If you will encounter any issues, don't hesitate to call me.",
-    "If you encountered any issues, don't hesitate calling me.",
-    "If you encounter any issues, don't hesitate call me."
-   ],
-   "tip": "Реальна умова: після if — теперішній час, не will."
-  },
-  {
-   "t": "Непряма мова",
-   "ua": "Керівниця сказала, що ми мусимо оцінити ризики.",
-   "ok": "The manager said that we had to assess the risks.",
-   "no": [
-    "The manager said that we must to assess the risks.",
-    "The manager said that we have assessed the risks.",
-    "The manager said that we has to assess the risks."
-   ],
-   "tip": "must у непрямій мові часто стає had to."
-  },
-  {
-   "t": "Збірні іменники",
-   "ua": "Уся його історія була суцільною брехнею.",
-   "ok": "His whole story was a pack of lies.",
-   "no": [
-    "His whole story was a flock of lies.",
-    "His whole story was a panel of lies.",
-    "His whole story was a fleet of lies."
-   ],
-   "tip": "Про брехню кажуть a pack of lies. A pack of cards — колода карт."
-  },
-  {
-   "t": "Збірні іменники",
-   "ua": "Хтось бачив велику в'язку ключів?",
-   "ok": "Has anyone seen a big bunch of keys?",
-   "no": [
-    "Has anyone seen a big flock of keys?",
-    "Has anyone seen a big herd of keys?",
-    "Has anyone seen a big panel of keys?"
-   ],
-   "tip": "В'язка ключів чи бананів — a bunch of."
-  },
-  {
-   "t": "Збірні іменники",
-   "ua": "На столі лежав стос листів.",
-   "ok": "There was a stack of letters on the table.",
-   "no": [
-    "There was a herd of letters on the table.",
-    "There was a fleet of letters on the table.",
-    "There was a panel of letters on the table."
-   ],
-   "tip": "Речі, складені одна на одну, — a stack of."
-  },
-  {
-   "t": "Слова: дім",
-   "ua": "Усі книжки охайно розставлені за абеткою.",
-   "ok": "All the books are neatly arranged in alphabetical order.",
-   "no": [
-    "All the books are neat arranged in alphabetical order.",
-    "All the books are neatly arranging in alphabetical order.",
-    "All the books are neatly arrange in alphabetical order."
-   ],
-   "tip": "Перед arranged потрібен прислівник: neat → neatly."
-  },
-  {
-   "t": "Слова: дім",
-   "ua": "Ремонт був дорогий, але вартий того.",
-   "ok": "The repair was expensive but worth it.",
-   "no": [
-    "The repair was expensive but worth of it.",
-    "The repair was expensive but worthy it.",
-    "The repair was expensive but worth to it."
-   ],
-   "tip": "Після worth прийменник не потрібен: worth it."
-  },
-  {
-   "t": "Збірні іменники",
-   "ua": "Дедалі більше доказів, що рух корисний.",
-   "ok": "There is a growing body of evidence that exercise is good for you.",
-   "no": [
-    "There is a growing body of evidences that exercise is good for you.",
-    "There is a growing mob of evidence that exercise is good for you.",
-    "There is a growing panel of evidence that exercise is good for you."
-   ],
-   "tip": "Сукупність доказів — a body of evidence. Evidence не має множини."
-  },
-  {
-   "t": "Збірні іменники",
-   "ua": "Дорогу перекрила отара овець.",
-   "ok": "A flock of sheep was blocking the road.",
-   "no": [
-    "A fleet of sheep was blocking the road.",
-    "A panel of sheep was blocking the road.",
-    "A stack of sheep was blocking the road."
-   ],
-   "tip": "Вівці й птахи — a flock of."
-  },
-  {
-   "t": "Збірні іменники",
-   "ua": "Повз нас проїхала колона чорних машин.",
-   "ok": "A fleet of black cars drove past us.",
-   "no": [
-    "A flock of black cars drove past us.",
-    "A herd of black cars drove past us.",
-    "A stack of black cars drove past us."
-   ],
-   "tip": "Кораблі й машини — a fleet of."
-  },
-  {
-   "t": "Past Perfect",
-   "ua": "Я не одразу його впізнала — його зовнішність змінилася.",
-   "ok": "I didn't recognize him at first — his appearance had changed.",
-   "no": [
-    "I didn't recognize him at first — his appearance has changed.",
-    "I don't recognize him at first — his appearance changed.",
-    "I didn't recognized him at first — his appearance had changed."
-   ],
-   "tip": "Зміна відбулася раніше за момент «не впізнала»: had changed."
-  },
-  {
-   "t": "Збірні іменники",
-   "ua": "Ми отримали зливу скарг.",
-   "ok": "We have received a flood of complaints.",
-   "no": [
-    "We have received a flood of complains.",
-    "We have received a panel of complaints.",
-    "We have received a herd of complaints."
-   ],
-   "tip": "Дуже багато скарг одразу — a flood of. Іменник — complaint, дієслово — complain."
   }
  ],
  "listening": [
