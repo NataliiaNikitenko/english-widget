@@ -5,6 +5,7 @@ import android.graphics.Bitmap;
 import android.graphics.Canvas;
 import android.graphics.Color;
 import android.graphics.Paint;
+import android.graphics.Path;
 import android.graphics.RectF;
 import android.graphics.Typeface;
 import android.text.Layout;
@@ -35,11 +36,21 @@ public class Renderer {
     static final int NOT_YET = Color.parseColor("#E0703C");
     static final int TRAINER = Color.parseColor("#3D7BFF");
 
-    public static Bitmap render(Context ctx, int w, int h, float d) {
+    /** The picture, and where its sound icon is, so that EnglishWidget can put the tap zone there. */
+    static class Picture {
+        Bitmap bmp;
+        float[] sound;   // the middle {x, y} in picture pixels, or null when no English word is on screen
+    }
+
+    public static Bitmap render(Context ctx, int w, int h, float d) { return picture(ctx, w, h, d).bmp; }
+
+    static Picture picture(Context ctx, int w, int h, float d) {
+        Picture out = new Picture();
         Data data = Data.get(ctx);
         State s = State.load(ctx);
 
         Bitmap bmp = Bitmap.createBitmap(Math.max(w, 1), Math.max(h, 1), Bitmap.Config.ARGB_8888);
+        out.bmp = bmp;
         Canvas c = new Canvas(bmp);
         Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
         p.setColor(BG);
@@ -49,7 +60,7 @@ public class Renderer {
         if (data.words.isEmpty()) {
             TextPaint t = paint(15 * d, TEXT, true);
             c.drawText("Слова ще завантажуються…", x0, y + 18 * d, t);
-            return bmp;
+            return out;
         }
 
         // --- line 1: title + status pill ---
@@ -117,7 +128,7 @@ public class Renderer {
             if (s.hard.contains(word.w)) y = block(c, "Повторення", paint(12 * d, NOT_YET, true), wide, x0, y, bottom, 1, 0);
             boolean ua = s.uaFirst(s.cur);
             if (s.open) {
-                y = block(c, word.w, paint(26 * d, TEXT, true), wide, x0, y, bottom, 2, 0);
+                y = wordLine(c, word.w, wide, x0, y, bottom, d, out);
                 y = block(c, word.ua, paint(16 * d, YELLOW, false), wide, x0, y + 2 * d, bottom, 2, 0);
                 y = block(c, word.ex, paint(13 * d, TEXT, false), wide, x0, y + 6 * d, bottom, 3, 0);
                 block(c, word.exua, paint(13 * d, TEXT2, false), wide, x0, y + 2 * d, bottom, 3, 0);
@@ -125,7 +136,7 @@ public class Renderer {
                 y = block(c, word.ua, paint(22 * d, TEXT, true), wide, x0, y, bottom, 2, 0);
                 block(c, "Як це англійською? Згадай, потім натисни «Переклад»", paint(14 * d, TEXT2, false), wide, x0, y + 4 * d, bottom, 2, 0);
             } else {
-                y = block(c, word.w, paint(26 * d, TEXT, true), wide, x0, y, bottom, 2, 0);
+                y = wordLine(c, word.w, wide, x0, y, bottom, d, out);
                 block(c, "Згадай переклад, потім натисни «Переклад»", paint(14 * d, TEXT2, false), wide, x0, y + 2 * d, bottom, 2, 0);
             }
         } else {
@@ -174,7 +185,44 @@ public class Renderer {
             if (tw > bw - 10 * d) { bt.setTextSize(bt.getTextSize() * (bw - 10 * d) / tw); tw = bt.measureText(label); }
             c.drawText(label, r.centerX() - tw / 2, r.centerY() + bt.getTextSize() * 0.35f, bt);
         }
-        return bmp;
+        return out;
+    }
+
+    /** The English word with a round sound icon right after it. */
+    static float wordLine(Canvas c, String w, float wide, float x0, float y, float bottom, float d, Picture out) {
+        float r = 16 * d, gap = 10 * d, room = wide - 2 * r - gap;
+        TextPaint tp = paint(26 * d, TEXT, true);
+        float y2 = block(c, w, tp, room, x0, y, bottom, 2, 0);
+        if (y2 <= y) return y2;   // no room for the word, so no icon
+        StaticLayout l = layout(w, tp, room, 2);   // block() left tp at the size it drew with
+        float tw = 0;
+        for (int i = 0; i < l.getLineCount(); i++) tw = Math.max(tw, l.getLineWidth(i));
+        float cx = x0 + Math.min(tw, room) + gap + r, cy = (y + y2) / 2;
+        soundIcon(c, cx, cy, r, d);
+        out.sound = new float[]{cx, cy};
+        return y2;
+    }
+
+    static void soundIcon(Canvas c, float cx, float cy, float r, float d) {
+        Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+        p.setColor(Color.parseColor("#3A3F4C"));
+        c.drawCircle(cx, cy, r, p);
+        p.setColor(TEXT);
+        Path s = new Path();   // the speaker
+        s.moveTo(cx - 8 * d, cy - 3 * d);
+        s.lineTo(cx - 5 * d, cy - 3 * d);
+        s.lineTo(cx - 0.5f * d, cy - 7 * d);
+        s.lineTo(cx - 0.5f * d, cy + 7 * d);
+        s.lineTo(cx - 5 * d, cy + 3 * d);
+        s.lineTo(cx - 8 * d, cy + 3 * d);
+        s.close();
+        c.drawPath(s, p);
+        p.setStyle(Paint.Style.STROKE);
+        p.setStrokeWidth(1.8f * d);
+        p.setStrokeCap(Paint.Cap.ROUND);
+        for (float a : new float[]{4 * d, 8 * d}) {   // the waves
+            c.drawArc(new RectF(cx - a, cy - a, cx + a, cy + a), -45, 90, false, p);
+        }
     }
 
     /** Text for screen readers (TalkBack). */

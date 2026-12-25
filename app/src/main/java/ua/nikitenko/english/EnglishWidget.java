@@ -11,6 +11,7 @@ import android.graphics.Bitmap;
 import android.net.Uri;
 import android.os.Bundle;
 import android.os.SystemClock;
+import android.view.View;
 import android.widget.RemoteViews;
 
 /**
@@ -97,6 +98,7 @@ public class EnglishWidget extends AppWidgetProvider {
      * The bottom row, by state:
      * words: Переклад | Тест | Слухати | Тренажер;  translation shown: Знаю | Ще ні | Слухати | Тренажер;
      * test: A | B | C | D;  test answered: Ще тест | Слова | Слухати | Тренажер.
+     * The sound icon next to the English word opens it in Cambridge Dictionary.
      * "Слухати" opens the listening part of the app, "Тренажер" opens the trainer.
      */
     static int trainerZone(State s) {
@@ -138,9 +140,9 @@ public class EnglishWidget extends AppWidgetProvider {
         if (w > max) { scale = max / w; h = Math.round(h * scale); w = (int) max; }
 
         State s = State.load(ctx);
-        Bitmap bmp = Renderer.render(ctx, w, h, d * scale);
+        Renderer.Picture pic = Renderer.picture(ctx, w, h, d * scale);
         RemoteViews rv = new RemoteViews(ctx.getPackageName(), R.layout.widget);
-        rv.setImageViewBitmap(R.id.img, bmp);
+        rv.setImageViewBitmap(R.id.img, pic.bmp);
         rv.setContentDescription(R.id.img, Renderer.describe(ctx));
         rv.setOnClickPendingIntent(R.id.zoneTop, tapIntent(ctx, TOP));
         int tz = trainerZone(s);
@@ -150,7 +152,36 @@ public class EnglishWidget extends AppWidgetProvider {
             PendingIntent pi = z == Z3 && !asking ? listenIntent(ctx) : z == tz ? trainerIntent(ctx) : tapIntent(ctx, z);
             rv.setOnClickPendingIntent(views[z - 1], pi);
         }
+        Data.Word word = s.word(Data.get(ctx), s.cur);
+        if (pic.sound != null && word != null) {
+            // a 48dp tap zone over the icon, kept above the bottom row and inside the widget
+            int size = Math.round(48 * d), wide = Math.round(w / scale), high = Math.round(h / scale);
+            int left = Math.max(0, Math.min(Math.round(pic.sound[0] / scale) - size / 2, wide - size));
+            int top = Math.max(0, Math.min(Math.round(pic.sound[1] / scale) - size / 2, high - Math.round(60 * d) - size));
+            rv.setViewVisibility(R.id.soundBox, View.VISIBLE);
+            rv.setViewPadding(R.id.soundBox, left, top, 0, 0);
+            rv.setContentDescription(R.id.sound, "Вимова слова " + word.w + " у Cambridge Dictionary");
+            rv.setOnClickPendingIntent(R.id.sound, dictionaryIntent(ctx, word.w));
+        } else {
+            rv.setViewVisibility(R.id.soundBox, View.GONE);
+        }
         mgr.updateAppWidget(id, rv);
+    }
+
+    /** The search of Cambridge Dictionary goes straight to the word's page, or shows close matches. */
+    static PendingIntent dictionaryIntent(Context ctx, String word) {
+        Uri u = Uri.parse("https://dictionary.cambridge.org/search/english/direct/").buildUpon()
+                .appendQueryParameter("q", lookup(word)).build();
+        Intent i = new Intent(Intent.ACTION_VIEW, u).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+        return PendingIntent.getActivity(ctx, 22, i,
+                PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+    }
+
+    /** The form to look up: "endeavour (endeavor)" → "endeavour", "mull (over)" → "mull over", "a herd of" → "herd". */
+    static String lookup(String w) {
+        String q = w.replaceAll("\\((up|over)\\)", "$1").replaceAll("\\(.*?\\)", " ").trim().replaceAll("\\s+", " ");
+        q = q.replaceFirst("^(a|an|the) ", "");
+        return q.matches("\\S+ of") ? q.substring(0, q.length() - 3) : q;
     }
 
     static PendingIntent tapIntent(Context ctx, int zone) {

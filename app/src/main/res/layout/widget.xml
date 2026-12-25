@@ -37,4 +37,17 @@
             <FrameLayout android:id="@+id/zone4" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
         </LinearLayout>
     </LinearLayout>
+
+    <!-- The sound icon next to the word. EnglishWidget moves it with padding, because the word's place changes. -->
+    <FrameLayout
+        android:id="@+id/soundBox"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone">
+
+        <FrameLayout
+            android:id="@+id/sound"
+            android:layout_width="48dp"
+            android:layout_height="48dp" />
+    </FrameLayout>
 </FrameLayout>
